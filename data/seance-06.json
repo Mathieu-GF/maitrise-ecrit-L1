@@ -1,0 +1,36 @@
+{
+  "seance": 6,
+  "titre": "Les homophones",
+  "statut": "demo",
+  "exercices": [
+    {
+      "type": "qcm",
+      "niveau": 1,
+      "question": "Il faut ___ préparer à cet examen.",
+      "choix": [
+        "ce",
+        "se"
+      ],
+      "reponse": "se",
+      "explication": "Se est un pronom réfléchi devant le verbe préparer."
+    },
+    {
+      "type": "qcm",
+      "niveau": 2,
+      "question": "Les étudiantes ___ rendu leur devoir.",
+      "choix": [
+        "on",
+        "ont"
+      ],
+      "reponse": "ont",
+      "explication": "Ont est le verbe avoir à la troisième personne du pluriel."
+    },
+    {
+      "type": "texte",
+      "niveau": 3,
+      "question": "Complétez : ___ que soient vos difficultés, persévérez.",
+      "reponse": "Quelles",
+      "explication": "Quel que s’écrit en deux mots et quel s’accorde avec le sujet difficultés."
+    }
+  ]
+}
