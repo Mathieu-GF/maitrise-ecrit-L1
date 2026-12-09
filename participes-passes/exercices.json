@@ -1,184 +1,184 @@
 {
-  "version": 3,
+  "version": 4,
   "lessons": [
     [
       "Reconnaître le participe passé",
-      "Le participe passé est une forme verbale : il peut accompagner un auxiliaire.",
-      "Elle a lu. / Elle veut lire.",
+      "Le **participe passé** est une forme du verbe. Il sert notamment à former les temps composés avec [[aux|avoir]] ou [[aux|être]]. Il peut aussi être employé comme un adjectif. Ne le confondez pas avec l’*infinitif*, qui est la forme donnée dans le dictionnaire.",
+      "Elle [[aux|a]] [[pp|lu]] un roman. / Elle veut [[inf|lire]] un roman. / Une lettre [[pp|écrite]] à la main.",
       "Cliquez sur le participe passé."
     ],
     [
       "Distinguer -é et -er",
-      "Après un verbe comme devoir ou pouvoir, on emploie souvent un infinitif ; après avoir, un participe passé.",
-      "Il faut lire. / Il a lu.",
+      "À l’oral, *-é* et *-er* se prononcent souvent de la même façon. Pour choisir, remplacez le verbe par **prendre** ou **pris**. Si *prendre* convient, écrivez -er ; si *pris* convient, il s’agit d’un participe passé, dont il faut ensuite vérifier l’accord.",
+      "Il faut [[inf|analyser]] (prendre). / Il a [[pp|analysé]] (pris).",
       "Choisissez la terminaison."
     ],
     [
       "Utiliser la substitution",
-      "Remplacez mentalement le verbe par prendre ou pris.",
-      "Il faut prendre → -er ; il a pris → -é.",
+      "La **substitution** permet de distinguer deux formes qui se ressemblent à l’oral. Remplacez seulement le verbe en question, sans modifier la construction. Si vous obtenez *prendre*, choisissez l’infinitif ; si vous obtenez *pris*, choisissez le participe passé.",
+      "Elle veut [[inf|lire]] → prendre. / Elle a [[pp|lu]] → pris.",
       "Quel remplacement convient ?"
     ],
     [
       "Identifier l’auxiliaire",
-      "Repérez être ou avoir dans la forme composée.",
-      "Elle a lu. / Elle est arrivée.",
+      "Dans un temps composé, le verbe comporte un **auxiliaire conjugué** et un participe passé. Repérez la forme d’avoir ou d’être : *a, ont, avait, est, sont, étaient…* Ne confondez pas l’auxiliaire et le participe.",
+      "Elle [[aux|a]] [[pp|lu]]. / Elle [[aux|est]] [[pp|arrivée]].",
       "Identifiez l’auxiliaire."
     ],
     [
       "Identifier le sujet",
-      "Avec être, le participe non pronominal s’accorde avec le sujet.",
-      "La série de lettres est conservée.",
+      "Pour trouver le sujet, demandez-vous **qui est-ce qui ?** devant le verbe. Dans un groupe nominal, repérez le nom principal : un complément du nom peut vous induire en erreur. Avec être (hors pronominaux), le participe s’accorde avec ce sujet.",
+      "[[nom|La série]] de lettres [[aux|est]] [[pp|conservée]]. Le noyau est *série*, non *lettres*.",
       "Cliquez sur le noyau du sujet."
     ],
     [
       "Genre et nombre",
-      "Identifiez le genre et le nombre du nom qui commande l’accord.",
-      "Lettres : féminin pluriel.",
+      "Le **genre** (masculin ou féminin) et le **nombre** (singulier ou pluriel) du mot qui commande l’accord déterminent la terminaison. Le déterminant aide souvent à les identifier. Attention : une forme de pluriel en -s n’indique pas le genre.",
+      "[[nom|La lettre]] : féminin singulier. / [[nom|Les lettres]] : féminin pluriel.",
       "Choisissez le genre et le nombre."
     ],
     [
       "Accorder avec être",
-      "Avec être hors pronominaux, accordez avec le sujet.",
-      "Les lettres sont écrites.",
+      "Avec l’auxiliaire **être**, hors verbes pronominaux, le participe passé s’accorde en genre et en nombre avec le sujet. Partez de la forme masculine singulière et ajoutez les marques nécessaires.",
+      "[[nom|Les lettres]] [[aux|sont]] [[pp|écrites]]. / [[nom|Le texte]] [[aux|est]] [[pp|écrit]].",
       "Écrivez le participe passé."
     ],
     [
       "Les formes du participe",
-      "Certaines formes sont irrégulières : écrit, lu, ouvert, pris.",
-      "Lire → lu.",
+      "Les participes ne se terminent pas tous en -é. Apprenez les formes de base des verbes courants : *lu, écrit, pris, fait, ouvert, couvert, né*. Le féminin révèle parfois une consonne finale.",
+      "Écrire → [[pp|écrit]] → écrite. / Prendre → [[pp|pris]] → prise. / Ouvrir → [[pp|ouvert]] → ouverte.",
       "Écrivez le participe passé au masculin singulier."
     ],
     [
       "Relire les accords avec être",
-      "Repérez le sujet puis vérifiez l’accord.",
-      "Les pages sont corrigées.",
+      "Pour relire, repérez d’abord l’auxiliaire **être**, puis le sujet. Comparez le genre et le nombre du sujet avec les marques du participe. Une phrase peut être entièrement correcte : ne corrigez pas systématiquement.",
+      "[[nom|Les pages]] [[aux|sont]] [[pp|corrigées]] : féminin pluriel.",
       "Cliquez sur les formes fautives ou « Aucune erreur »."
     ],
     [
-      "Bilan des fondamentaux",
-      "Identifiez la forme verbale, puis appliquez la règle adaptée.",
-      "Il faut lire ; les pages sont lues.",
+      "Exercice de synthèse",
+      "Mobilisez les étapes précédentes : distinguez infinitif et participe, repérez l’auxiliaire, puis identifiez le sujet si l’auxiliaire est être. Vérifiez la forme du participe avant d’ajouter les marques d’accord.",
+      "Il faut [[inf|lire]]. / [[nom|Les pages]] [[aux|sont]] [[pp|lues]].",
       "Choisissez ou écrivez la forme correcte."
     ],
     [
-      "Repérer le COD",
-      "Reprenez mentalement sujet + verbe + qui ou quoi ? Une réponse directe peut être un COD.",
-      "Elle lit quoi ? Un roman.",
-      "Cliquez sur le nom ou le pronom qui permet de déterminer l’accord."
+      "Trouver le COD : la question mentale",
+      "Le **complément d’objet direct (COD)** désigne ce sur quoi porte l’action du verbe. Reprenez mentalement le **sujet + le verbe + qui ? ou quoi ?**. La réponse doit être directement reliée au verbe, sans préposition. Nous commençons par des phrases simples avec avoir, avant de chercher les accords.",
+      "La chercheuse [[aux|a]] [[pp|lu]] quoi ? [[nom|La lettre]].",
+      "Construisez la question mentale en choisissant les quatre éléments."
     ],
     [
-      "Construire la question mentale",
-      "Sujet + verbe + qui/quoi ? Cherchez une réponse directe. Attention aux attributs et aux compléments circonstanciels.",
-      "La chercheuse a lu quoi ? La lettre.",
-      "Construisez la question puis identifiez la réponse."
+      "Déplier la phrase",
+      "Lorsque l’ordre des mots est complexe, retrouvez une phrase simple : **sujet + verbe + complément**. Remplacez le pronom par le groupe nominal qu’il reprend. Pour cette manipulation, le participe est remis à sa forme de base ; nous reviendrons ensuite à la phrase originale.",
+      "[[nom|Les œuvres que]] nous avons [[pp|étudiées]] → Nous avons [[pp|étudié]] [[nom|les œuvres]].",
+      "Reconstituez la phrase simple en cliquant sur les groupes de mots dans l’ordre."
     ],
     [
-      "Distinguer COD et COI",
-      "Le COD est directement lié au verbe ; le COI est souvent introduit par une préposition.",
-      "Elle lit le texte ; elle parle du texte.",
-      "Le complément est-il direct ou indirect ?"
+      "Retrouver le COD derrière le pronom",
+      "Les pronoms *le, la, les, l’* et le relatif *que* peuvent occuper la fonction COD. Retrouvez le nom qu’ils représentent en posant la question mentale. Le nom donne le genre et le nombre ; le pronom occupe la fonction COD dans la proposition.",
+      "[[nom|Ces lettres]], il [[nom|les]] a [[pp|conservées]]. Il a conservé quoi ? Ces lettres.",
+      "Identifiez le nom ou le pronom qui permet de retrouver le COD."
     ],
     [
-      "La position du COD",
-      "Avec avoir, cherchez si le COD précède le participe.",
-      "Les lettres qu’elle a lues.",
-      "Indiquez la position du COD."
+      "Le verbe a-t-il un COD ?",
+      "La question **sujet + verbe + qui/quoi ?** doit produire une réponse directe. Si le verbe exige *à* ou *de*, le complément est indirect. Certains verbes n’ont aucun complément d’objet dans la phrase. Un complément de temps ou de lieu n’est pas nécessairement un COD.",
+      "Elle a lu [[nom|un roman]]. / Elle a parlé *du roman*. / Elle a travaillé.",
+      "Choisissez la nature du complément d’objet."
     ],
     [
-      "Identifier l’antécédent",
-      "Que peut reprendre un groupe nominal et être COD du verbe qui suit.",
-      "Les lettres que nous avons lues.",
-      "Cliquez sur le nom antécédent de « que »."
+      "Observer la place du COD",
+      "Après avoir identifié le COD par la question mentale, revenez à la **phrase d’origine**. Comparez la place du COD (ou du pronom qui le représente) à celle du participe passé. Ne confondez pas cette place avec celle qu’il occupe dans la phrase dépliée.",
+      "Elle a [[pp|lu]] [[nom|les lettres]]. / [[nom|Les lettres qu’]]elle a [[pp|lues]].",
+      "Indiquez si le COD est avant, après ou absent."
     ],
     [
-      "Accorder avec avoir",
-      "Accord avec le COD seulement s’il précède le participe.",
-      "Elle a lu les lettres / les lettres qu’elle a lues.",
-      "Écrivez le participe."
+      "Comprendre la règle d’accord",
+      "Avec **avoir**, le participe passé s’accorde avec le COD uniquement si celui-ci est placé avant lui. Sans COD ou si le COD suit le participe, la forme reste invariable. Comparez les deux constructions pour observer le changement.",
+      "Elle a [[pp|lu]] [[nom|les lettres]]. / [[nom|Les lettres que]] nous avons [[pp|lues]].",
+      "Manipulez les deux constructions, puis choisissez la forme correcte."
     ],
     [
-      "Transformer une phrase",
-      "Le déplacement du COD peut changer l’accord.",
-      "Elle a lu les lettres → les lettres qu’elle a lues.",
-      "Complétez la transformation."
+      "Réaliser l’accord avec guidage",
+      "Retrouvez le COD par la question mentale ; observez sa place dans la phrase originale. S’il précède le participe, déterminez son genre et son nombre. Sinon, conservez la forme de base.",
+      "[[nom|Les pages qu’]]elle a [[pp|corrigées]] : féminin pluriel.",
+      "Suivez les indices, puis écrivez la forme correcte."
     ],
     [
-      "Justifier un accord",
-      "Le sujet ne commande pas l’accord avec avoir.",
-      "Les pages qu’elle a corrigées.",
-      "Choisissez la justification."
+      "Accorder en autonomie",
+      "Appliquez mentalement les étapes sans les afficher : **sujet + verbe + qui/quoi ?** ; place du COD ; genre et nombre. Le sujet ne commande pas l’accord avec avoir.",
+      "Les étudiantes ont [[pp|lu]] un texte. / [[nom|Les pages]] qu’elles ont [[pp|lues]].",
+      "Écrivez le participe passé sans guidage."
     ],
     [
-      "Relire les accords avec avoir",
-      "Repérez les COD antéposés avant de corriger.",
-      "Les pages qu’elle a corrigées.",
-      "Cliquez sur la forme fautive ou « Aucune erreur »."
+      "Relire et corriger",
+      "Repérez les participes employés avec avoir. Pour chacun, identifiez le COD et sa place. Comparez ensuite sa terminaison avec la règle. Certaines phrases ne contiennent aucune faute.",
+      "[[nom|Les pages qu’]]elle a [[pp|corrigées]] : accord correct.",
+      "Cliquez sur les formes fautives ou choisissez « Aucune erreur »."
     ],
     [
-      "Bilan de l’accord avec avoir",
-      "Sujet + verbe + qui/quoi ? Puis place du COD.",
-      "Les lettres que nous avons lues.",
-      "Appliquez le raisonnement."
+      "Exercice de synthèse",
+      "Réinvestissez toute la démarche : déplier si nécessaire, poser la question mentale, retrouver le COD, observer sa position et accorder. Essayez d’abord sans consulter la règle.",
+      "[[nom|Les lettres que]] nous avons [[pp|lues]]. / Nous avons [[pp|lu]] [[nom|les lettres]].",
+      "Mobilisez la méthode selon la consigne de chaque question."
     ],
     [
       "Reconnaître les verbes pronominaux",
-      "Un verbe pronominal comporte un pronom réfléchi et se conjugue avec être aux temps composés.",
-      "Elles se sont vues.",
+      "Un **verbe pronominal** comporte un pronom lié au sujet : me, te, se, nous, vous. Aux temps composés, il utilise être. Attention : cela ne signifie pas que l’accord se fait toujours avec le sujet.",
+      "Elles [[nom|se]] [[aux|sont]] [[pp|vues]]. / Elles [[aux|ont]] [[pp|lu]].",
       "La construction est-elle pronominale ?"
     ],
     [
       "La fonction de se",
-      "Se peut être COD ou COI selon la construction du verbe.",
-      "Voir quelqu’un / parler à quelqu’un.",
+      "Pour les pronominaux occasionnels, retrouvez la construction non pronominale : voir quelqu’un (COD), parler à quelqu’un (COI). Si *se* est COD, il précède le participe. Si *se* est COI, recherchez un autre COD.",
+      "Elles [[nom|se]] sont [[pp|vues]] (voir quelqu’un). / Elles se sont [[pp|parlé]] (parler à quelqu’un).",
       "Identifiez la fonction de se."
     ],
     [
       "Les pronominaux réfléchis",
-      "Lorsque se est COD, accordez avec le sujet qu’il reprend.",
-      "Elle s’est lavée.",
+      "Dans un emploi réfléchi, le sujet exerce une action sur lui-même. Si le pronom réfléchi est COD, accordez avec le sujet qu’il reprend. Si un autre COD suit le participe, celui-ci reste invariable.",
+      "Elle [[nom|s’]]est [[pp|lavée]]. / Elle s’est [[pp|lavé]] [[nom|les mains]].",
       "Écrivez le participe."
     ],
     [
       "Les pronominaux réciproques",
-      "Distinguez se COD et se COI.",
-      "Elles se sont vues ; elles se sont parlé.",
+      "Dans un emploi réciproque, les personnes agissent les unes sur les autres. Reconstituez le verbe : rencontrer quelqu’un ou écrire à quelqu’un ? La fonction du pronom détermine l’accord.",
+      "Elles se sont [[pp|rencontrées]]. / Elles se sont [[pp|écrit]].",
       "Écrivez le participe."
     ],
     [
       "Les essentiellement pronominaux",
-      "Pour ces verbes, l’accord se fait généralement avec le sujet.",
-      "Elles se sont souvenues.",
+      "Certains verbes sont essentiellement pronominaux : *se souvenir, s’enfuir, s’évanouir*. Le participe s’accorde généralement avec le sujet ; il existe des exceptions lexicales, comme *s’arroger*.",
+      "[[nom|Elles]] se sont [[pp|souvenues]]. / [[nom|Ils]] se sont [[pp|enfuis]].",
       "Écrivez le participe."
     ],
     [
       "Un autre COD",
-      "Si se est COI, cherchez un autre COD ; accordez avec celui-ci s’il précède.",
-      "Les lettres qu’elles se sont écrites.",
+      "Si *se* est COI, recherchez un autre COD par la question mentale. S’il précède le participe, accordez avec lui ; s’il suit, conservez la forme de base.",
+      "[[nom|Les lettres qu’]]elles se sont [[pp|écrites]]. / Elles se sont [[pp|écrit]] [[nom|des lettres]].",
       "Écrivez le participe."
     ],
     [
       "Constructions complexes",
-      "Analysez la construction entière : se rendre compte, se laver les mains, se souvenir.",
-      "Elles se sont rendu compte.",
+      "Analysez la construction entière, sans appliquer automatiquement la règle d’être. Dans *se rendre compte*, rendu reste invariable ; dans *se laver les mains*, le COD suit le participe.",
+      "Elles se sont [[pp|rendu]] compte de leur erreur. / Elles se sont [[pp|lavé]] [[nom|les mains]].",
       "Complétez."
     ],
     [
       "Justifier les accords pronominaux",
-      "La fonction de se est déterminante dans les constructions occasionnelles.",
-      "Elles se sont parlé : COI.",
+      "Justifier un accord suppose d’identifier la construction : le pronom est-il COD, COI, ou fait-il partie d’un verbe essentiellement pronominal ? Cherchez ensuite un éventuel autre COD.",
+      "Elles se sont [[pp|parlé]] : parler à quelqu’un, donc se est COI.",
       "Choisissez le raisonnement."
     ],
     [
       "Relire les pronominaux",
-      "Vérifiez la fonction de se et la présence d’un autre COD.",
-      "Elles se sont parlé.",
+      "Relisez les pronominaux en repérant le pronom, le verbe et l’éventuel autre COD. Ne vous fiez pas uniquement à l’auxiliaire être. Certaines formes invariables sont correctes.",
+      "Elles se sont [[pp|parlé]] puis se sont [[pp|retrouvées]].",
       "Repérez la faute ou choisissez « Aucune erreur »."
     ],
     [
-      "Bilan général",
-      "Appliquez successivement : auxiliaire, sujet ou COD, position, genre et nombre.",
-      "Les lettres qu’elles se sont écrites.",
+      "Exercice de synthèse",
+      "Mobilisez l’ensemble de la méthode : repérez la forme verbale, l’auxiliaire, le sujet ou le COD pertinent et sa place. Pour les pronominaux, vérifiez la construction du verbe.",
+      "[[nom|Les lettres qu’]]elles se sont [[pp|écrites]].",
       "Résolvez les exercices."
     ]
   ],
@@ -2022,229 +2022,6 @@
       "id": 150,
       "u": 10,
       "series": 0,
-      "t": "word",
-      "p": "La chercheuse a rédigé la lettre.",
-      "a": [
-        5
-      ],
-      "e": "La chercheuse a rédigé quoi ? la lettre.",
-      "o": [],
-      "alternatives": []
-    },
-    {
-      "id": 151,
-      "u": 10,
-      "series": 0,
-      "t": "word",
-      "p": "Les archives, les étudiants les ont classées.",
-      "a": [
-        4
-      ],
-      "e": "Le pronom est le COD ; il reprend les archives. Le nom référent est également accepté.",
-      "o": [],
-      "alternatives": [
-        [
-          1
-        ]
-      ]
-    },
-    {
-      "id": 152,
-      "u": 10,
-      "series": 0,
-      "t": "word",
-      "p": "Le lecteur a relu le manuscrit.",
-      "a": [
-        5
-      ],
-      "e": "Le lecteur a relu quoi ? le manuscrit.",
-      "o": [],
-      "alternatives": []
-    },
-    {
-      "id": 153,
-      "u": 10,
-      "series": 0,
-      "t": "word",
-      "p": "Les poèmes, les écrivaines les ont étudiés.",
-      "a": [
-        4
-      ],
-      "e": "Le pronom est le COD ; il reprend les poèmes. Le nom référent est également accepté.",
-      "o": [],
-      "alternatives": [
-        [
-          1
-        ]
-      ]
-    },
-    {
-      "id": 154,
-      "u": 10,
-      "series": 0,
-      "t": "word",
-      "p": "Le professeur a écrit la préface.",
-      "a": [
-        5
-      ],
-      "e": "Le professeur a écrit quoi ? la préface.",
-      "o": [],
-      "alternatives": []
-    },
-    {
-      "id": 155,
-      "u": 10,
-      "series": 1,
-      "t": "word",
-      "p": "Les nouvelles, les correctrices les ont lues.",
-      "a": [
-        4
-      ],
-      "e": "Le pronom est le COD ; il reprend les nouvelles. Le nom référent est également accepté.",
-      "o": [],
-      "alternatives": [
-        [
-          1
-        ]
-      ]
-    },
-    {
-      "id": 156,
-      "u": 10,
-      "series": 1,
-      "t": "word",
-      "p": "La romancière a ouvert le dossier.",
-      "a": [
-        5
-      ],
-      "e": "La romancière a ouvert quoi ? le dossier.",
-      "o": [],
-      "alternatives": []
-    },
-    {
-      "id": 157,
-      "u": 10,
-      "series": 1,
-      "t": "word",
-      "p": "Les passages, les chercheurs les ont choisis.",
-      "a": [
-        4
-      ],
-      "e": "Le pronom est le COD ; il reprend les passages. Le nom référent est également accepté.",
-      "o": [],
-      "alternatives": [
-        [
-          1
-        ]
-      ]
-    },
-    {
-      "id": 158,
-      "u": 10,
-      "series": 1,
-      "t": "word",
-      "p": "Le critique a retenu la citation.",
-      "a": [
-        5
-      ],
-      "e": "Le critique a retenu quoi ? la citation.",
-      "o": [],
-      "alternatives": []
-    },
-    {
-      "id": 159,
-      "u": 10,
-      "series": 1,
-      "t": "word",
-      "p": "Les hypothèses, les lectrices les ont formulées.",
-      "a": [
-        4
-      ],
-      "e": "Le pronom est le COD ; il reprend les hypothèses. Le nom référent est également accepté.",
-      "o": [],
-      "alternatives": [
-        [
-          1
-        ]
-      ]
-    },
-    {
-      "id": 160,
-      "u": 10,
-      "series": 2,
-      "t": "word",
-      "p": "La traductrice a traduit le chapitre.",
-      "a": [
-        5
-      ],
-      "e": "La traductrice a traduit quoi ? le chapitre.",
-      "o": [],
-      "alternatives": []
-    },
-    {
-      "id": 161,
-      "u": 10,
-      "series": 2,
-      "t": "word",
-      "p": "Les documents, les archivistes les ont conservés.",
-      "a": [
-        4
-      ],
-      "e": "Le pronom est le COD ; il reprend les documents. Le nom référent est également accepté.",
-      "o": [],
-      "alternatives": [
-        [
-          1
-        ]
-      ]
-    },
-    {
-      "id": 162,
-      "u": 10,
-      "series": 2,
-      "t": "word",
-      "p": "Le doctorant a corrigé la conclusion.",
-      "a": [
-        5
-      ],
-      "e": "Le doctorant a corrigé quoi ? la conclusion.",
-      "o": [],
-      "alternatives": []
-    },
-    {
-      "id": 163,
-      "u": 10,
-      "series": 2,
-      "t": "word",
-      "p": "Les références, les étudiantes les ont vérifiées.",
-      "a": [
-        4
-      ],
-      "e": "Le pronom est le COD ; il reprend les références. Le nom référent est également accepté.",
-      "o": [],
-      "alternatives": [
-        [
-          1
-        ]
-      ]
-    },
-    {
-      "id": 164,
-      "u": 10,
-      "series": 2,
-      "t": "word",
-      "p": "La bibliothécaire a publié le texte.",
-      "a": [
-        5
-      ],
-      "e": "La bibliothécaire a publié quoi ? le texte.",
-      "o": [],
-      "alternatives": []
-    },
-    {
-      "id": 165,
-      "u": 11,
-      "series": 0,
       "t": "reason",
       "p": "La chercheuse a rédigé la lettre.",
       "a": [
@@ -2253,7 +2030,7 @@
         1,
         0
       ],
-      "e": "La chercheuse a rédigé quoi ? la lettre. Le COD est direct.",
+      "e": "La chercheuse a rédigé quoi ? La lettre.",
       "o": [],
       "steps": [
         [
@@ -2276,61 +2053,27 @@
       ]
     },
     {
-      "id": 166,
-      "u": 11,
-      "series": 0,
-      "t": "reason",
-      "p": "Les étudiants ont classé les archives.",
-      "a": [
-        0,
-        0,
-        1,
-        0
-      ],
-      "e": "Les étudiants ont classé quoi ? les archives. Le COD est direct.",
-      "o": [],
-      "steps": [
-        [
-          "Les étudiants",
-          "Les archives"
-        ],
-        [
-          "ont classé",
-          "ont"
-        ],
-        [
-          "qui ?",
-          "quoi ?",
-          "à quoi ?"
-        ],
-        [
-          "les archives",
-          "Pas de COD"
-        ]
-      ]
-    },
-    {
-      "id": 167,
-      "u": 11,
+      "id": 151,
+      "u": 10,
       "series": 0,
       "t": "reason",
       "p": "Le lecteur a relu le manuscrit.",
       "a": [
-        0,
-        0,
         1,
-        0
+        1,
+        1,
+        1
       ],
-      "e": "Le lecteur a relu quoi ? le manuscrit. Le COD est direct.",
+      "e": "Le lecteur a relu quoi ? Le manuscrit.",
       "o": [],
       "steps": [
         [
-          "Le lecteur",
-          "Le manuscrit"
+          "Le manuscrit",
+          "Le lecteur"
         ],
         [
-          "a relu",
-          "a"
+          "a",
+          "a relu"
         ],
         [
           "qui ?",
@@ -2338,32 +2081,32 @@
           "à quoi ?"
         ],
         [
-          "le manuscrit",
-          "Pas de COD"
+          "Pas de COD",
+          "le manuscrit"
         ]
       ]
     },
     {
-      "id": 168,
-      "u": 11,
+      "id": 152,
+      "u": 10,
       "series": 0,
       "t": "reason",
-      "p": "Les écrivaines ont étudié les poèmes.",
+      "p": "Les écrivaines ont rencontré deux lecteurs.",
       "a": [
         0,
         0,
-        1,
+        0,
         0
       ],
-      "e": "Les écrivaines ont étudié quoi ? les poèmes. Le COD est direct.",
+      "e": "Les écrivaines ont rencontré qui ? Deux lecteurs. Le COD est directement lié au verbe.",
       "o": [],
       "steps": [
         [
           "Les écrivaines",
-          "Les poèmes"
+          "Deux lecteurs"
         ],
         [
-          "ont étudié",
+          "ont rencontré",
           "ont"
         ],
         [
@@ -2372,33 +2115,33 @@
           "à quoi ?"
         ],
         [
-          "les poèmes",
+          "deux lecteurs",
           "Pas de COD"
         ]
       ]
     },
     {
-      "id": 169,
-      "u": 11,
+      "id": 153,
+      "u": 10,
       "series": 0,
       "t": "reason",
       "p": "Le professeur a écrit la préface.",
       "a": [
-        0,
-        0,
         1,
-        0
+        1,
+        1,
+        1
       ],
-      "e": "Le professeur a écrit quoi ? la préface. Le COD est direct.",
+      "e": "Le professeur a écrit quoi ? La préface.",
       "o": [],
       "steps": [
         [
-          "Le professeur",
-          "La préface"
+          "La préface",
+          "Le professeur"
         ],
         [
-          "a écrit",
-          "a"
+          "a",
+          "a écrit"
         ],
         [
           "qui ?",
@@ -2406,32 +2149,32 @@
           "à quoi ?"
         ],
         [
-          "la préface",
-          "Pas de COD"
+          "Pas de COD",
+          "la préface"
         ]
       ]
     },
     {
-      "id": 170,
-      "u": 11,
-      "series": 1,
+      "id": 154,
+      "u": 10,
+      "series": 0,
       "t": "reason",
-      "p": "Les correctrices ont lu les nouvelles.",
+      "p": "Les étudiantes ont choisi les nouvelles.",
       "a": [
         0,
         0,
         1,
         0
       ],
-      "e": "Les correctrices ont lu quoi ? les nouvelles. Le COD est direct.",
+      "e": "Les étudiantes ont choisi quoi ? Les nouvelles.",
       "o": [],
       "steps": [
         [
-          "Les correctrices",
+          "Les étudiantes",
           "Les nouvelles"
         ],
         [
-          "ont lu",
+          "ont choisi",
           "ont"
         ],
         [
@@ -2446,23 +2189,125 @@
       ]
     },
     {
-      "id": 171,
-      "u": 11,
+      "id": 155,
+      "u": 10,
       "series": 1,
       "t": "reason",
-      "p": "La romancière a ouvert le dossier.",
+      "p": "Le critique a retenu les hypothèses.",
+      "a": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "e": "Le critique a retenu quoi ? Les hypothèses.",
+      "o": [],
+      "steps": [
+        [
+          "Les hypothèses",
+          "Le critique"
+        ],
+        [
+          "a",
+          "a retenu"
+        ],
+        [
+          "qui ?",
+          "quoi ?",
+          "à quoi ?"
+        ],
+        [
+          "Pas de COD",
+          "les hypothèses"
+        ]
+      ]
+    },
+    {
+      "id": 156,
+      "u": 10,
+      "series": 1,
+      "t": "reason",
+      "p": "La bibliothécaire a classé les archives.",
       "a": [
         0,
         0,
         1,
         0
       ],
-      "e": "La romancière a ouvert quoi ? le dossier. Le COD est direct.",
+      "e": "La bibliothécaire a classé quoi ? Les archives.",
       "o": [],
       "steps": [
         [
-          "La romancière",
-          "Le dossier"
+          "La bibliothécaire",
+          "Les archives"
+        ],
+        [
+          "a classé",
+          "a"
+        ],
+        [
+          "qui ?",
+          "quoi ?",
+          "à quoi ?"
+        ],
+        [
+          "les archives",
+          "Pas de COD"
+        ]
+      ]
+    },
+    {
+      "id": 157,
+      "u": 10,
+      "series": 1,
+      "t": "reason",
+      "p": "Les historiens ont interrogé un témoin.",
+      "a": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "e": "Les historiens ont interrogé qui ? Un témoin. Le COD est directement lié au verbe.",
+      "o": [],
+      "steps": [
+        [
+          "Un témoin",
+          "Les historiens"
+        ],
+        [
+          "ont",
+          "ont interrogé"
+        ],
+        [
+          "qui ?",
+          "quoi ?",
+          "à quoi ?"
+        ],
+        [
+          "Pas de COD",
+          "un témoin"
+        ]
+      ]
+    },
+    {
+      "id": 158,
+      "u": 10,
+      "series": 1,
+      "t": "reason",
+      "p": "La lectrice a ouvert la revue.",
+      "a": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "e": "La lectrice a ouvert quoi ? La revue.",
+      "o": [],
+      "steps": [
+        [
+          "La lectrice",
+          "La revue"
         ],
         [
           "a ouvert",
@@ -2474,476 +2319,783 @@
           "à quoi ?"
         ],
         [
-          "le dossier",
+          "la revue",
           "Pas de COD"
         ]
       ]
+    },
+    {
+      "id": 159,
+      "u": 10,
+      "series": 1,
+      "t": "reason",
+      "p": "Les correcteurs ont signalé les erreurs.",
+      "a": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "e": "Les correcteurs ont signalé quoi ? Les erreurs.",
+      "o": [],
+      "steps": [
+        [
+          "Les erreurs",
+          "Les correcteurs"
+        ],
+        [
+          "ont",
+          "ont signalé"
+        ],
+        [
+          "qui ?",
+          "quoi ?",
+          "à quoi ?"
+        ],
+        [
+          "Pas de COD",
+          "les erreurs"
+        ]
+      ]
+    },
+    {
+      "id": 160,
+      "u": 10,
+      "series": 2,
+      "t": "reason",
+      "p": "Le narrateur a évoqué les souvenirs.",
+      "a": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "e": "Le narrateur a évoqué quoi ? Les souvenirs.",
+      "o": [],
+      "steps": [
+        [
+          "Le narrateur",
+          "Les souvenirs"
+        ],
+        [
+          "a évoqué",
+          "a"
+        ],
+        [
+          "qui ?",
+          "quoi ?",
+          "à quoi ?"
+        ],
+        [
+          "les souvenirs",
+          "Pas de COD"
+        ]
+      ]
+    },
+    {
+      "id": 161,
+      "u": 10,
+      "series": 2,
+      "t": "reason",
+      "p": "La romancière a décrit la ville.",
+      "a": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "e": "La romancière a décrit quoi ? La ville.",
+      "o": [],
+      "steps": [
+        [
+          "La ville",
+          "La romancière"
+        ],
+        [
+          "a",
+          "a décrit"
+        ],
+        [
+          "qui ?",
+          "quoi ?",
+          "à quoi ?"
+        ],
+        [
+          "Pas de COD",
+          "la ville"
+        ]
+      ]
+    },
+    {
+      "id": 162,
+      "u": 10,
+      "series": 2,
+      "t": "reason",
+      "p": "Les chercheurs ont invité une spécialiste.",
+      "a": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "e": "Les chercheurs ont invité qui ? Une spécialiste. Le COD est directement lié au verbe.",
+      "o": [],
+      "steps": [
+        [
+          "Les chercheurs",
+          "Une spécialiste"
+        ],
+        [
+          "ont invité",
+          "ont"
+        ],
+        [
+          "qui ?",
+          "quoi ?",
+          "à quoi ?"
+        ],
+        [
+          "une spécialiste",
+          "Pas de COD"
+        ]
+      ]
+    },
+    {
+      "id": 163,
+      "u": 10,
+      "series": 2,
+      "t": "reason",
+      "p": "La documentaliste a retrouvé les photographies.",
+      "a": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "e": "La documentaliste a retrouvé quoi ? Les photographies.",
+      "o": [],
+      "steps": [
+        [
+          "Les photographies",
+          "La documentaliste"
+        ],
+        [
+          "a",
+          "a retrouvé"
+        ],
+        [
+          "qui ?",
+          "quoi ?",
+          "à quoi ?"
+        ],
+        [
+          "Pas de COD",
+          "les photographies"
+        ]
+      ]
+    },
+    {
+      "id": 164,
+      "u": 10,
+      "series": 2,
+      "t": "reason",
+      "p": "Les étudiants ont appris la règle.",
+      "a": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "e": "Les étudiants ont appris quoi ? La règle.",
+      "o": [],
+      "steps": [
+        [
+          "Les étudiants",
+          "La règle"
+        ],
+        [
+          "ont appris",
+          "ont"
+        ],
+        [
+          "qui ?",
+          "quoi ?",
+          "à quoi ?"
+        ],
+        [
+          "la règle",
+          "Pas de COD"
+        ]
+      ]
+    },
+    {
+      "id": 165,
+      "u": 11,
+      "series": 0,
+      "t": "order",
+      "p": "La lettre que la chercheuse a rédigée fait partie du corpus.",
+      "a": [
+        1,
+        2,
+        0
+      ],
+      "e": "La chercheuse a rédigé quoi ? La lettre. Phrase simple : La chercheuse a rédigé la lettre.",
+      "o": [],
+      "parts": [
+        "la lettre",
+        "La chercheuse",
+        "a rédigé",
+        "que"
+      ],
+      "simple": "La chercheuse a rédigé la lettre."
+    },
+    {
+      "id": 166,
+      "u": 11,
+      "series": 0,
+      "t": "order",
+      "p": "Le manuscrit que le lecteur a relu fait partie du corpus.",
+      "a": [
+        3,
+        0,
+        1
+      ],
+      "e": "Le lecteur a relu quoi ? Le manuscrit. Phrase simple : Le lecteur a relu le manuscrit.",
+      "o": [],
+      "parts": [
+        "a relu",
+        "le manuscrit",
+        "que",
+        "Le lecteur"
+      ],
+      "simple": "Le lecteur a relu le manuscrit."
+    },
+    {
+      "id": 167,
+      "u": 11,
+      "series": 0,
+      "t": "order",
+      "p": "Les poèmes que les écrivaines ont étudiés font partie du corpus.",
+      "a": [
+        2,
+        1,
+        3
+      ],
+      "e": "Les écrivaines ont étudié quoi ? Les poèmes. Phrase simple : Les écrivaines ont étudié les poèmes.",
+      "o": [],
+      "parts": [
+        "que",
+        "ont étudié",
+        "Les écrivaines",
+        "les poèmes"
+      ],
+      "simple": "Les écrivaines ont étudié les poèmes."
+    },
+    {
+      "id": 168,
+      "u": 11,
+      "series": 0,
+      "t": "order",
+      "p": "La préface que le professeur a écrite fait partie du corpus.",
+      "a": [
+        1,
+        2,
+        0
+      ],
+      "e": "Le professeur a écrit quoi ? La préface. Phrase simple : Le professeur a écrit la préface.",
+      "o": [],
+      "parts": [
+        "la préface",
+        "Le professeur",
+        "a écrit",
+        "que"
+      ],
+      "simple": "Le professeur a écrit la préface."
+    },
+    {
+      "id": 169,
+      "u": 11,
+      "series": 0,
+      "t": "order",
+      "p": "Les nouvelles que les étudiantes ont choisies font partie du corpus.",
+      "a": [
+        3,
+        0,
+        1
+      ],
+      "e": "Les étudiantes ont choisi quoi ? Les nouvelles. Phrase simple : Les étudiantes ont choisi les nouvelles.",
+      "o": [],
+      "parts": [
+        "ont choisi",
+        "les nouvelles",
+        "que",
+        "Les étudiantes"
+      ],
+      "simple": "Les étudiantes ont choisi les nouvelles."
+    },
+    {
+      "id": 170,
+      "u": 11,
+      "series": 1,
+      "t": "order",
+      "p": "Les hypothèses, le critique les a retenues.",
+      "a": [
+        2,
+        1,
+        3
+      ],
+      "e": "Le critique a retenu quoi ? Les hypothèses. Phrase simple : Le critique a retenu les hypothèses.",
+      "o": [],
+      "parts": [
+        "les",
+        "a retenu",
+        "Le critique",
+        "les hypothèses"
+      ],
+      "simple": "Le critique a retenu les hypothèses."
+    },
+    {
+      "id": 171,
+      "u": 11,
+      "series": 1,
+      "t": "order",
+      "p": "Les archives que la bibliothécaire a classées font partie du corpus.",
+      "a": [
+        1,
+        2,
+        0
+      ],
+      "e": "La bibliothécaire a classé quoi ? Les archives. Phrase simple : La bibliothécaire a classé les archives.",
+      "o": [],
+      "parts": [
+        "les archives",
+        "La bibliothécaire",
+        "a classé",
+        "que"
+      ],
+      "simple": "La bibliothécaire a classé les archives."
     },
     {
       "id": 172,
       "u": 11,
       "series": 1,
-      "t": "reason",
-      "p": "Les chercheurs ont choisi les passages.",
+      "t": "order",
+      "p": "Les documents, les historiens les ont consultés.",
       "a": [
+        3,
         0,
-        0,
-        1,
-        0
+        1
       ],
-      "e": "Les chercheurs ont choisi quoi ? les passages. Le COD est direct.",
+      "e": "Les historiens ont consulté quoi ? Les documents. Phrase simple : Les historiens ont consulté les documents.",
       "o": [],
-      "steps": [
-        [
-          "Les chercheurs",
-          "Les passages"
-        ],
-        [
-          "ont choisi",
-          "ont"
-        ],
-        [
-          "qui ?",
-          "quoi ?",
-          "à quoi ?"
-        ],
-        [
-          "les passages",
-          "Pas de COD"
-        ]
-      ]
+      "parts": [
+        "ont consulté",
+        "les documents",
+        "les",
+        "Les historiens"
+      ],
+      "simple": "Les historiens ont consulté les documents."
     },
     {
       "id": 173,
       "u": 11,
       "series": 1,
-      "t": "reason",
-      "p": "Le critique a retenu la citation.",
+      "t": "order",
+      "p": "La revue que la lectrice a ouverte fait partie du corpus.",
       "a": [
-        0,
-        0,
+        2,
         1,
-        0
+        3
       ],
-      "e": "Le critique a retenu quoi ? la citation. Le COD est direct.",
+      "e": "La lectrice a ouvert quoi ? La revue. Phrase simple : La lectrice a ouvert la revue.",
       "o": [],
-      "steps": [
-        [
-          "Le critique",
-          "La citation"
-        ],
-        [
-          "a retenu",
-          "a"
-        ],
-        [
-          "qui ?",
-          "quoi ?",
-          "à quoi ?"
-        ],
-        [
-          "la citation",
-          "Pas de COD"
-        ]
-      ]
+      "parts": [
+        "que",
+        "a ouvert",
+        "La lectrice",
+        "la revue"
+      ],
+      "simple": "La lectrice a ouvert la revue."
     },
     {
       "id": 174,
       "u": 11,
       "series": 1,
-      "t": "reason",
-      "p": "Les lectrices ont formulé les hypothèses.",
+      "t": "order",
+      "p": "Les erreurs, les correcteurs les ont signalées.",
       "a": [
-        0,
-        0,
         1,
+        2,
         0
       ],
-      "e": "Les lectrices ont formulé quoi ? les hypothèses. Le COD est direct.",
+      "e": "Les correcteurs ont signalé quoi ? Les erreurs. Phrase simple : Les correcteurs ont signalé les erreurs.",
       "o": [],
-      "steps": [
-        [
-          "Les lectrices",
-          "Les hypothèses"
-        ],
-        [
-          "ont formulé",
-          "ont"
-        ],
-        [
-          "qui ?",
-          "quoi ?",
-          "à quoi ?"
-        ],
-        [
-          "les hypothèses",
-          "Pas de COD"
-        ]
-      ]
+      "parts": [
+        "les erreurs",
+        "Les correcteurs",
+        "ont signalé",
+        "les"
+      ],
+      "simple": "Les correcteurs ont signalé les erreurs."
     },
     {
       "id": 175,
       "u": 11,
       "series": 2,
-      "t": "reason",
-      "p": "La traductrice a traduit le chapitre.",
+      "t": "order",
+      "p": "Les souvenirs que le narrateur a évoqués font partie du corpus.",
       "a": [
+        3,
         0,
-        0,
-        1,
-        0
+        1
       ],
-      "e": "La traductrice a traduit quoi ? le chapitre. Le COD est direct.",
+      "e": "Le narrateur a évoqué quoi ? Les souvenirs. Phrase simple : Le narrateur a évoqué les souvenirs.",
       "o": [],
-      "steps": [
-        [
-          "La traductrice",
-          "Le chapitre"
-        ],
-        [
-          "a traduit",
-          "a"
-        ],
-        [
-          "qui ?",
-          "quoi ?",
-          "à quoi ?"
-        ],
-        [
-          "le chapitre",
-          "Pas de COD"
-        ]
-      ]
+      "parts": [
+        "a évoqué",
+        "les souvenirs",
+        "que",
+        "Le narrateur"
+      ],
+      "simple": "Le narrateur a évoqué les souvenirs."
     },
     {
       "id": 176,
       "u": 11,
       "series": 2,
-      "t": "reason",
-      "p": "Les archivistes ont conservé les documents.",
+      "t": "order",
+      "p": "La ville que la romancière a décrite fait partie du corpus.",
       "a": [
-        0,
-        0,
+        2,
         1,
-        0
+        3
       ],
-      "e": "Les archivistes ont conservé quoi ? les documents. Le COD est direct.",
+      "e": "La romancière a décrit quoi ? La ville. Phrase simple : La romancière a décrit la ville.",
       "o": [],
-      "steps": [
-        [
-          "Les archivistes",
-          "Les documents"
-        ],
-        [
-          "ont conservé",
-          "ont"
-        ],
-        [
-          "qui ?",
-          "quoi ?",
-          "à quoi ?"
-        ],
-        [
-          "les documents",
-          "Pas de COD"
-        ]
-      ]
+      "parts": [
+        "que",
+        "a décrit",
+        "La romancière",
+        "la ville"
+      ],
+      "simple": "La romancière a décrit la ville."
     },
     {
       "id": 177,
       "u": 11,
       "series": 2,
-      "t": "reason",
-      "p": "Le doctorant a corrigé la conclusion.",
+      "t": "order",
+      "p": "Les inscriptions que les chercheurs ont traduites font partie du corpus.",
       "a": [
-        0,
-        0,
         1,
+        2,
         0
       ],
-      "e": "Le doctorant a corrigé quoi ? la conclusion. Le COD est direct.",
+      "e": "Les chercheurs ont traduit quoi ? Les inscriptions. Phrase simple : Les chercheurs ont traduit les inscriptions.",
       "o": [],
-      "steps": [
-        [
-          "Le doctorant",
-          "La conclusion"
-        ],
-        [
-          "a corrigé",
-          "a"
-        ],
-        [
-          "qui ?",
-          "quoi ?",
-          "à quoi ?"
-        ],
-        [
-          "la conclusion",
-          "Pas de COD"
-        ]
-      ]
+      "parts": [
+        "les inscriptions",
+        "Les chercheurs",
+        "ont traduit",
+        "que"
+      ],
+      "simple": "Les chercheurs ont traduit les inscriptions."
     },
     {
       "id": 178,
       "u": 11,
       "series": 2,
-      "t": "reason",
-      "p": "Les étudiantes ont vérifié les références.",
+      "t": "order",
+      "p": "Les photographies, la documentaliste les a retrouvées.",
       "a": [
+        3,
         0,
-        0,
-        1,
-        0
+        1
       ],
-      "e": "Les étudiantes ont vérifié quoi ? les références. Le COD est direct.",
+      "e": "La documentaliste a retrouvé quoi ? Les photographies. Phrase simple : La documentaliste a retrouvé les photographies.",
       "o": [],
-      "steps": [
-        [
-          "Les étudiantes",
-          "Les références"
-        ],
-        [
-          "ont vérifié",
-          "ont"
-        ],
-        [
-          "qui ?",
-          "quoi ?",
-          "à quoi ?"
-        ],
-        [
-          "les références",
-          "Pas de COD"
-        ]
-      ]
+      "parts": [
+        "a retrouvé",
+        "les photographies",
+        "les",
+        "La documentaliste"
+      ],
+      "simple": "La documentaliste a retrouvé les photographies."
     },
     {
       "id": 179,
       "u": 11,
       "series": 2,
-      "t": "reason",
-      "p": "La bibliothécaire a publié le texte.",
+      "t": "order",
+      "p": "La règle que les étudiants ont apprise fait partie du corpus.",
       "a": [
-        0,
-        0,
+        2,
         1,
-        0
+        3
       ],
-      "e": "La bibliothécaire a publié quoi ? le texte. Le COD est direct.",
+      "e": "Les étudiants ont appris quoi ? La règle. Phrase simple : Les étudiants ont appris la règle.",
       "o": [],
-      "steps": [
-        [
-          "La bibliothécaire",
-          "Le texte"
-        ],
-        [
-          "a publié",
-          "a"
-        ],
-        [
-          "qui ?",
-          "quoi ?",
-          "à quoi ?"
-        ],
-        [
-          "le texte",
-          "Pas de COD"
-        ]
-      ]
+      "parts": [
+        "que",
+        "ont appris",
+        "Les étudiants",
+        "la règle"
+      ],
+      "simple": "Les étudiants ont appris la règle."
     },
     {
       "id": 180,
       "u": 12,
       "series": 0,
-      "t": "choice",
-      "p": "La chercheuse a rédigé la lettre.",
-      "a": "COD",
-      "e": "Vérifiez si la construction exige une préposition.",
-      "o": [
-        "COD",
-        "COI"
+      "t": "word",
+      "p": "La lettre que la chercheuse a rédigée fait partie du corpus.",
+      "a": [
+        2
+      ],
+      "e": "La chercheuse a rédigé quoi ? La lettre. Le pronom « que » reprend « la lettre ».",
+      "o": [],
+      "alternatives": [
+        [
+          1
+        ]
       ]
     },
     {
       "id": 181,
       "u": 12,
       "series": 0,
-      "t": "choice",
-      "p": "Les étudiants ont parlé aux lecteurs.",
-      "a": "COI",
-      "e": "Vérifiez si la construction exige une préposition.",
-      "o": [
-        "COD",
-        "COI"
+      "t": "word",
+      "p": "Le manuscrit que le lecteur a relu fait partie du corpus.",
+      "a": [
+        2
+      ],
+      "e": "Le lecteur a relu quoi ? Le manuscrit. Le pronom « que » reprend « le manuscrit ».",
+      "o": [],
+      "alternatives": [
+        [
+          1
+        ]
       ]
     },
     {
       "id": 182,
       "u": 12,
       "series": 0,
-      "t": "choice",
-      "p": "Le lecteur a relu le manuscrit.",
-      "a": "COD",
-      "e": "Vérifiez si la construction exige une préposition.",
-      "o": [
-        "COD",
-        "COI"
+      "t": "word",
+      "p": "Les poèmes que les écrivaines ont étudiés font partie du corpus.",
+      "a": [
+        2
+      ],
+      "e": "Les écrivaines ont étudié quoi ? Les poèmes. Le pronom « que » reprend « les poèmes ».",
+      "o": [],
+      "alternatives": [
+        [
+          1
+        ]
       ]
     },
     {
       "id": 183,
       "u": 12,
       "series": 0,
-      "t": "choice",
-      "p": "Les écrivaines ont participé au débat.",
-      "a": "COI",
-      "e": "Vérifiez si la construction exige une préposition.",
-      "o": [
-        "COD",
-        "COI"
+      "t": "word",
+      "p": "La préface que le professeur a écrite fait partie du corpus.",
+      "a": [
+        2
+      ],
+      "e": "Le professeur a écrit quoi ? La préface. Le pronom « que » reprend « la préface ».",
+      "o": [],
+      "alternatives": [
+        [
+          1
+        ]
       ]
     },
     {
       "id": 184,
       "u": 12,
       "series": 0,
-      "t": "choice",
-      "p": "Le professeur a écrit la préface.",
-      "a": "COD",
-      "e": "Vérifiez si la construction exige une préposition.",
-      "o": [
-        "COD",
-        "COI"
+      "t": "word",
+      "p": "Les nouvelles que les étudiantes ont choisies font partie du corpus.",
+      "a": [
+        2
+      ],
+      "e": "Les étudiantes ont choisi quoi ? Les nouvelles. Le pronom « que » reprend « les nouvelles ».",
+      "o": [],
+      "alternatives": [
+        [
+          1
+        ]
       ]
     },
     {
       "id": 185,
       "u": 12,
       "series": 1,
-      "t": "choice",
-      "p": "Les correctrices ont répondu à la question.",
-      "a": "COI",
-      "e": "Vérifiez si la construction exige une préposition.",
-      "o": [
-        "COD",
-        "COI"
+      "t": "word",
+      "p": "Les hypothèses, le critique les a retenues.",
+      "a": [
+        4
+      ],
+      "e": "Le critique a retenu quoi ? Les hypothèses. Le pronom « les » reprend « les hypothèses ».",
+      "o": [],
+      "alternatives": [
+        [
+          1
+        ]
       ]
     },
     {
       "id": 186,
       "u": 12,
       "series": 1,
-      "t": "choice",
-      "p": "La romancière a ouvert le dossier.",
-      "a": "COD",
-      "e": "Vérifiez si la construction exige une préposition.",
-      "o": [
-        "COD",
-        "COI"
+      "t": "word",
+      "p": "Les archives que la bibliothécaire a classées font partie du corpus.",
+      "a": [
+        2
+      ],
+      "e": "La bibliothécaire a classé quoi ? Les archives. Le pronom « que » reprend « les archives ».",
+      "o": [],
+      "alternatives": [
+        [
+          1
+        ]
       ]
     },
     {
       "id": 187,
       "u": 12,
       "series": 1,
-      "t": "choice",
-      "p": "Les chercheurs ont réfléchi au problème.",
-      "a": "COI",
-      "e": "Vérifiez si la construction exige une préposition.",
-      "o": [
-        "COD",
-        "COI"
+      "t": "word",
+      "p": "Les documents, les historiens les ont consultés.",
+      "a": [
+        2
+      ],
+      "e": "Les historiens ont consulté quoi ? Les documents. Le pronom « les » reprend « les documents ».",
+      "o": [],
+      "alternatives": [
+        [
+          1
+        ]
       ]
     },
     {
       "id": 188,
       "u": 12,
       "series": 1,
-      "t": "choice",
-      "p": "Le critique a retenu la citation.",
-      "a": "COD",
-      "e": "Vérifiez si la construction exige une préposition.",
-      "o": [
-        "COD",
-        "COI"
+      "t": "word",
+      "p": "La revue que la lectrice a ouverte fait partie du corpus.",
+      "a": [
+        2
+      ],
+      "e": "La lectrice a ouvert quoi ? La revue. Le pronom « que » reprend « la revue ».",
+      "o": [],
+      "alternatives": [
+        [
+          1
+        ]
       ]
     },
     {
       "id": 189,
       "u": 12,
       "series": 1,
-      "t": "choice",
-      "p": "Les lectrices ont assisté à la conférence.",
-      "a": "COI",
-      "e": "Vérifiez si la construction exige une préposition.",
-      "o": [
-        "COD",
-        "COI"
+      "t": "word",
+      "p": "Les erreurs, les correcteurs les ont signalées.",
+      "a": [
+        2
+      ],
+      "e": "Les correcteurs ont signalé quoi ? Les erreurs. Le pronom « les » reprend « les erreurs ».",
+      "o": [],
+      "alternatives": [
+        [
+          1
+        ]
       ]
     },
     {
       "id": 190,
       "u": 12,
       "series": 2,
-      "t": "choice",
-      "p": "La traductrice a traduit le chapitre.",
-      "a": "COD",
-      "e": "Vérifiez si la construction exige une préposition.",
-      "o": [
-        "COD",
-        "COI"
+      "t": "word",
+      "p": "Les souvenirs que le narrateur a évoqués font partie du corpus.",
+      "a": [
+        2
+      ],
+      "e": "Le narrateur a évoqué quoi ? Les souvenirs. Le pronom « que » reprend « les souvenirs ».",
+      "o": [],
+      "alternatives": [
+        [
+          1
+        ]
       ]
     },
     {
       "id": 191,
       "u": 12,
       "series": 2,
-      "t": "choice",
-      "p": "Les archivistes ont parlé aux lecteurs.",
-      "a": "COI",
-      "e": "Vérifiez si la construction exige une préposition.",
-      "o": [
-        "COD",
-        "COI"
+      "t": "word",
+      "p": "La ville que la romancière a décrite fait partie du corpus.",
+      "a": [
+        2
+      ],
+      "e": "La romancière a décrit quoi ? La ville. Le pronom « que » reprend « la ville ».",
+      "o": [],
+      "alternatives": [
+        [
+          1
+        ]
       ]
     },
     {
       "id": 192,
       "u": 12,
       "series": 2,
-      "t": "choice",
-      "p": "Le doctorant a corrigé la conclusion.",
-      "a": "COD",
-      "e": "Vérifiez si la construction exige une préposition.",
-      "o": [
-        "COD",
-        "COI"
+      "t": "word",
+      "p": "Les inscriptions que les chercheurs ont traduites font partie du corpus.",
+      "a": [
+        2
+      ],
+      "e": "Les chercheurs ont traduit quoi ? Les inscriptions. Le pronom « que » reprend « les inscriptions ».",
+      "o": [],
+      "alternatives": [
+        [
+          1
+        ]
       ]
     },
     {
       "id": 193,
       "u": 12,
       "series": 2,
-      "t": "choice",
-      "p": "Les étudiantes ont participé au débat.",
-      "a": "COI",
-      "e": "Vérifiez si la construction exige une préposition.",
-      "o": [
-        "COD",
-        "COI"
+      "t": "word",
+      "p": "Les photographies, la documentaliste les a retrouvées.",
+      "a": [
+        4
+      ],
+      "e": "La documentaliste a retrouvé quoi ? Les photographies. Le pronom « les » reprend « les photographies ».",
+      "o": [],
+      "alternatives": [
+        [
+          1
+        ]
       ]
     },
     {
       "id": 194,
       "u": 12,
       "series": 2,
-      "t": "choice",
-      "p": "La bibliothécaire a publié le texte.",
-      "a": "COD",
-      "e": "Vérifiez si la construction exige une préposition.",
-      "o": [
-        "COD",
-        "COI"
+      "t": "word",
+      "p": "La règle que les étudiants ont apprise fait partie du corpus.",
+      "a": [
+        2
+      ],
+      "e": "Les étudiants ont appris quoi ? La règle. Le pronom « que » reprend « la règle ».",
+      "o": [],
+      "alternatives": [
+        [
+          1
+        ]
       ]
     },
     {
@@ -2951,12 +3103,12 @@
       "u": 13,
       "series": 0,
       "t": "choice",
-      "p": "La lettre que la chercheuse a rédigée.",
-      "a": "Avant",
-      "e": "Repérez le COD, puis sa position par rapport au participe.",
+      "p": "La chercheuse a rédigé la lettre.",
+      "a": "COD",
+      "e": "La chercheuse a rédigé quoi ? La lettre.",
       "o": [
-        "Avant",
-        "Après",
+        "COD",
+        "COI",
         "Absent"
       ]
     },
@@ -2965,12 +3117,12 @@
       "u": 13,
       "series": 0,
       "t": "choice",
-      "p": "Les étudiants ont classé les archives.",
-      "a": "Après",
-      "e": "Repérez le COD, puis sa position par rapport au participe.",
+      "p": "La chercheuse a parlé du manuscrit.",
+      "a": "COI",
+      "e": "Parler de quoi ? Du manuscrit : complément indirect.",
       "o": [
-        "Avant",
-        "Après",
+        "COD",
+        "COI",
         "Absent"
       ]
     },
@@ -2979,12 +3131,12 @@
       "u": 13,
       "series": 0,
       "t": "choice",
-      "p": "Le lecteur a réfléchi.",
+      "p": "Les étudiants ont travaillé.",
       "a": "Absent",
-      "e": "Repérez le COD, puis sa position par rapport au participe.",
+      "e": "Travailler est ici sans complément d’objet.",
       "o": [
-        "Avant",
-        "Après",
+        "COD",
+        "COI",
         "Absent"
       ]
     },
@@ -2993,12 +3145,12 @@
       "u": 13,
       "series": 0,
       "t": "choice",
-      "p": "Les poèmes que les écrivaines ont étudiés.",
-      "a": "Avant",
-      "e": "Repérez le COD, puis sa position par rapport au participe.",
+      "p": "Le professeur a écrit la préface.",
+      "a": "COD",
+      "e": "Le professeur a écrit quoi ? La préface.",
       "o": [
-        "Avant",
-        "Après",
+        "COD",
+        "COI",
         "Absent"
       ]
     },
@@ -3007,12 +3159,12 @@
       "u": 13,
       "series": 0,
       "t": "choice",
-      "p": "Le professeur a écrit la préface.",
-      "a": "Après",
-      "e": "Repérez le COD, puis sa position par rapport au participe.",
+      "p": "Les étudiants ont répondu aux questions.",
+      "a": "COI",
+      "e": "Répondre à quoi ? Aux questions.",
       "o": [
-        "Avant",
-        "Après",
+        "COD",
+        "COI",
         "Absent"
       ]
     },
@@ -3021,12 +3173,12 @@
       "u": 13,
       "series": 1,
       "t": "choice",
-      "p": "Les correctrices ont réfléchi.",
+      "p": "La lectrice a hésité.",
       "a": "Absent",
-      "e": "Repérez le COD, puis sa position par rapport au participe.",
+      "e": "Aucun complément d’objet.",
       "o": [
-        "Avant",
-        "Après",
+        "COD",
+        "COI",
         "Absent"
       ]
     },
@@ -3035,12 +3187,12 @@
       "u": 13,
       "series": 1,
       "t": "choice",
-      "p": "Le dossier que la romancière a ouvert.",
-      "a": "Avant",
-      "e": "Repérez le COD, puis sa position par rapport au participe.",
+      "p": "La bibliothécaire a classé les archives.",
+      "a": "COD",
+      "e": "La bibliothécaire a classé quoi ? Les archives.",
       "o": [
-        "Avant",
-        "Après",
+        "COD",
+        "COI",
         "Absent"
       ]
     },
@@ -3049,12 +3201,12 @@
       "u": 13,
       "series": 1,
       "t": "choice",
-      "p": "Les chercheurs ont choisi les passages.",
-      "a": "Après",
-      "e": "Repérez le COD, puis sa position par rapport au participe.",
+      "p": "Le lecteur a renoncé à cette édition.",
+      "a": "COI",
+      "e": "Renoncer à quoi ? À cette édition.",
       "o": [
-        "Avant",
-        "Après",
+        "COD",
+        "COI",
         "Absent"
       ]
     },
@@ -3063,12 +3215,12 @@
       "u": 13,
       "series": 1,
       "t": "choice",
-      "p": "Le critique a réfléchi.",
+      "p": "Le professeur a souri.",
       "a": "Absent",
-      "e": "Repérez le COD, puis sa position par rapport au participe.",
+      "e": "Aucun complément d’objet.",
       "o": [
-        "Avant",
-        "Après",
+        "COD",
+        "COI",
         "Absent"
       ]
     },
@@ -3077,12 +3229,12 @@
       "u": 13,
       "series": 1,
       "t": "choice",
-      "p": "Les hypothèses que les lectrices ont formulées.",
-      "a": "Avant",
-      "e": "Repérez le COD, puis sa position par rapport au participe.",
+      "p": "Les correcteurs ont signalé les erreurs.",
+      "a": "COD",
+      "e": "Les correcteurs ont signalé quoi ? Les erreurs.",
       "o": [
-        "Avant",
-        "Après",
+        "COD",
+        "COI",
         "Absent"
       ]
     },
@@ -3091,12 +3243,12 @@
       "u": 13,
       "series": 2,
       "t": "choice",
-      "p": "La traductrice a traduit le chapitre.",
-      "a": "Après",
-      "e": "Repérez le COD, puis sa position par rapport au participe.",
+      "p": "Les critiques ont discuté de ce roman.",
+      "a": "COI",
+      "e": "Discuter de quoi ? De ce roman.",
       "o": [
-        "Avant",
-        "Après",
+        "COD",
+        "COI",
         "Absent"
       ]
     },
@@ -3105,12 +3257,12 @@
       "u": 13,
       "series": 2,
       "t": "choice",
-      "p": "Les archivistes ont réfléchi.",
+      "p": "Les chercheurs ont avancé.",
       "a": "Absent",
-      "e": "Repérez le COD, puis sa position par rapport au participe.",
+      "e": "Aucun complément d’objet.",
       "o": [
-        "Avant",
-        "Après",
+        "COD",
+        "COI",
         "Absent"
       ]
     },
@@ -3119,12 +3271,12 @@
       "u": 13,
       "series": 2,
       "t": "choice",
-      "p": "La conclusion que le doctorant a corrigée.",
-      "a": "Avant",
-      "e": "Repérez le COD, puis sa position par rapport au participe.",
+      "p": "Les chercheurs ont traduit les inscriptions.",
+      "a": "COD",
+      "e": "Les chercheurs ont traduit quoi ? Les inscriptions.",
       "o": [
-        "Avant",
-        "Après",
+        "COD",
+        "COI",
         "Absent"
       ]
     },
@@ -3133,12 +3285,12 @@
       "u": 13,
       "series": 2,
       "t": "choice",
-      "p": "Les étudiantes ont vérifié les références.",
-      "a": "Après",
-      "e": "Repérez le COD, puis sa position par rapport au participe.",
+      "p": "La romancière a pensé à son enfance.",
+      "a": "COI",
+      "e": "Penser à quoi ? À son enfance.",
       "o": [
-        "Avant",
-        "Après",
+        "COD",
+        "COI",
         "Absent"
       ]
     },
@@ -3147,12 +3299,12 @@
       "u": 13,
       "series": 2,
       "t": "choice",
-      "p": "La bibliothécaire a réfléchi.",
+      "p": "Les auteurs ont dormi.",
       "a": "Absent",
-      "e": "Repérez le COD, puis sa position par rapport au participe.",
+      "e": "Aucun complément d’objet.",
       "o": [
-        "Avant",
-        "Après",
+        "COD",
+        "COI",
         "Absent"
       ]
     },
@@ -3160,715 +3312,942 @@
       "id": 210,
       "u": 14,
       "series": 0,
-      "t": "word",
-      "p": "La lettre que la chercheuse a rédigée.",
-      "a": [
-        1
-      ],
-      "e": "Ce nom est repris par le pronom relatif que.",
-      "o": [],
-      "alternatives": []
+      "t": "choice",
+      "p": "La lettre que la chercheuse a rédigée fait partie du corpus.",
+      "a": "Avant",
+      "e": "La chercheuse a rédigé quoi ? La lettre. Le pronom est avant le participe.",
+      "o": [
+        "Avant",
+        "Après",
+        "Absent"
+      ]
     },
     {
       "id": 211,
       "u": 14,
       "series": 0,
-      "t": "word",
-      "p": "Les archives que les étudiants ont classées.",
-      "a": [
-        1
-      ],
-      "e": "Ce nom est repris par le pronom relatif que.",
-      "o": [],
-      "alternatives": []
+      "t": "choice",
+      "p": "Le lecteur a relu le manuscrit.",
+      "a": "Après",
+      "e": "Le lecteur a relu quoi ? Le manuscrit. Le COD suit le participe.",
+      "o": [
+        "Avant",
+        "Après",
+        "Absent"
+      ]
     },
     {
       "id": 212,
       "u": 14,
       "series": 0,
-      "t": "word",
-      "p": "Le manuscrit que le lecteur a relu.",
-      "a": [
-        1
-      ],
-      "e": "Ce nom est repris par le pronom relatif que.",
-      "o": [],
-      "alternatives": []
+      "t": "choice",
+      "p": "Les étudiants ont travaillé.",
+      "a": "Absent",
+      "e": "Travailler est ici sans complément d’objet.",
+      "o": [
+        "Avant",
+        "Après",
+        "Absent"
+      ]
     },
     {
       "id": 213,
       "u": 14,
       "series": 0,
-      "t": "word",
-      "p": "Les poèmes que les écrivaines ont étudiés.",
-      "a": [
-        1
-      ],
-      "e": "Ce nom est repris par le pronom relatif que.",
-      "o": [],
-      "alternatives": []
+      "t": "choice",
+      "p": "La préface, le professeur l’a écrite.",
+      "a": "Avant",
+      "e": "Le professeur a écrit quoi ? La préface. Le pronom est avant le participe.",
+      "o": [
+        "Avant",
+        "Après",
+        "Absent"
+      ]
     },
     {
       "id": 214,
       "u": 14,
       "series": 0,
-      "t": "word",
-      "p": "La préface que le professeur a écrite.",
-      "a": [
-        1
-      ],
-      "e": "Ce nom est repris par le pronom relatif que.",
-      "o": [],
-      "alternatives": []
+      "t": "choice",
+      "p": "Les étudiantes ont choisi les nouvelles.",
+      "a": "Après",
+      "e": "Les étudiantes ont choisi quoi ? Les nouvelles. Le COD suit le participe.",
+      "o": [
+        "Avant",
+        "Après",
+        "Absent"
+      ]
     },
     {
       "id": 215,
       "u": 14,
       "series": 1,
-      "t": "word",
-      "p": "Les nouvelles que les correctrices ont lues.",
-      "a": [
-        1
-      ],
-      "e": "Ce nom est repris par le pronom relatif que.",
-      "o": [],
-      "alternatives": []
+      "t": "choice",
+      "p": "La lectrice a hésité.",
+      "a": "Absent",
+      "e": "Aucun complément d’objet.",
+      "o": [
+        "Avant",
+        "Après",
+        "Absent"
+      ]
     },
     {
       "id": 216,
       "u": 14,
       "series": 1,
-      "t": "word",
-      "p": "Le dossier que la romancière a ouvert.",
-      "a": [
-        1
-      ],
-      "e": "Ce nom est repris par le pronom relatif que.",
-      "o": [],
-      "alternatives": []
+      "t": "choice",
+      "p": "Les archives que la bibliothécaire a classées font partie du corpus.",
+      "a": "Avant",
+      "e": "La bibliothécaire a classé quoi ? Les archives. Le pronom est avant le participe.",
+      "o": [
+        "Avant",
+        "Après",
+        "Absent"
+      ]
     },
     {
       "id": 217,
       "u": 14,
       "series": 1,
-      "t": "word",
-      "p": "Les passages que les chercheurs ont choisis.",
-      "a": [
-        1
-      ],
-      "e": "Ce nom est repris par le pronom relatif que.",
-      "o": [],
-      "alternatives": []
+      "t": "choice",
+      "p": "Les historiens ont consulté les documents.",
+      "a": "Après",
+      "e": "Les historiens ont consulté quoi ? Les documents. Le COD suit le participe.",
+      "o": [
+        "Avant",
+        "Après",
+        "Absent"
+      ]
     },
     {
       "id": 218,
       "u": 14,
       "series": 1,
-      "t": "word",
-      "p": "La citation que le critique a retenue.",
-      "a": [
-        1
-      ],
-      "e": "Ce nom est repris par le pronom relatif que.",
-      "o": [],
-      "alternatives": []
+      "t": "choice",
+      "p": "Le professeur a souri.",
+      "a": "Absent",
+      "e": "Aucun complément d’objet.",
+      "o": [
+        "Avant",
+        "Après",
+        "Absent"
+      ]
     },
     {
       "id": 219,
       "u": 14,
       "series": 1,
-      "t": "word",
-      "p": "Les hypothèses que les lectrices ont formulées.",
-      "a": [
-        1
-      ],
-      "e": "Ce nom est repris par le pronom relatif que.",
-      "o": [],
-      "alternatives": []
+      "t": "choice",
+      "p": "Les erreurs, les correcteurs les ont signalées.",
+      "a": "Avant",
+      "e": "Les correcteurs ont signalé quoi ? Les erreurs. Le pronom est avant le participe.",
+      "o": [
+        "Avant",
+        "Après",
+        "Absent"
+      ]
     },
     {
       "id": 220,
       "u": 14,
       "series": 2,
-      "t": "word",
-      "p": "Le chapitre que la traductrice a traduit.",
-      "a": [
-        1
-      ],
-      "e": "Ce nom est repris par le pronom relatif que.",
-      "o": [],
-      "alternatives": []
+      "t": "choice",
+      "p": "Le narrateur a évoqué les souvenirs.",
+      "a": "Après",
+      "e": "Le narrateur a évoqué quoi ? Les souvenirs. Le COD suit le participe.",
+      "o": [
+        "Avant",
+        "Après",
+        "Absent"
+      ]
     },
     {
       "id": 221,
       "u": 14,
       "series": 2,
-      "t": "word",
-      "p": "Les documents que les archivistes ont conservés.",
-      "a": [
-        1
-      ],
-      "e": "Ce nom est repris par le pronom relatif que.",
-      "o": [],
-      "alternatives": []
+      "t": "choice",
+      "p": "Les chercheurs ont avancé.",
+      "a": "Absent",
+      "e": "Aucun complément d’objet.",
+      "o": [
+        "Avant",
+        "Après",
+        "Absent"
+      ]
     },
     {
       "id": 222,
       "u": 14,
       "series": 2,
-      "t": "word",
-      "p": "La conclusion que le doctorant a corrigée.",
-      "a": [
-        1
-      ],
-      "e": "Ce nom est repris par le pronom relatif que.",
-      "o": [],
-      "alternatives": []
+      "t": "choice",
+      "p": "Les inscriptions que les chercheurs ont traduites font partie du corpus.",
+      "a": "Avant",
+      "e": "Les chercheurs ont traduit quoi ? Les inscriptions. Le pronom est avant le participe.",
+      "o": [
+        "Avant",
+        "Après",
+        "Absent"
+      ]
     },
     {
       "id": 223,
       "u": 14,
       "series": 2,
-      "t": "word",
-      "p": "Les références que les étudiantes ont vérifiées.",
-      "a": [
-        1
-      ],
-      "e": "Ce nom est repris par le pronom relatif que.",
-      "o": [],
-      "alternatives": []
+      "t": "choice",
+      "p": "La documentaliste a retrouvé les photographies.",
+      "a": "Après",
+      "e": "La documentaliste a retrouvé quoi ? Les photographies. Le COD suit le participe.",
+      "o": [
+        "Avant",
+        "Après",
+        "Absent"
+      ]
     },
     {
       "id": 224,
       "u": 14,
       "series": 2,
-      "t": "word",
-      "p": "Le texte que la bibliothécaire a publié.",
-      "a": [
-        1
-      ],
-      "e": "Ce nom est repris par le pronom relatif que.",
-      "o": [],
-      "alternatives": []
+      "t": "choice",
+      "p": "Les auteurs ont dormi.",
+      "a": "Absent",
+      "e": "Aucun complément d’objet.",
+      "o": [
+        "Avant",
+        "Après",
+        "Absent"
+      ]
     },
     {
       "id": 225,
       "u": 15,
       "series": 0,
-      "t": "input",
-      "p": "La chercheuse a … (rédiger) la lettre.",
-      "a": "rédigé",
-      "e": "COD avant : accord ; COD après : forme de base.",
-      "o": []
+      "t": "compare",
+      "p": "La chercheuse a rédigé la lettre. → La lettre que la chercheuse a …",
+      "a": "rédigée",
+      "e": "La chercheuse a rédigé quoi ? La lettre. COD placé avant : accord avec la lettre.",
+      "o": [
+        "rédigé",
+        "rédigée",
+        "rédigés",
+        "rédigées"
+      ],
+      "after": [
+        "La chercheuse a",
+        "rédigé",
+        "la lettre."
+      ],
+      "before": [
+        "La lettre que",
+        "la chercheuse a",
+        "rédigée"
+      ],
+      "base": "rédigé",
+      "agreed": "rédigée"
     },
     {
       "id": 226,
       "u": 15,
       "series": 0,
-      "t": "input",
-      "p": "Les archives que les étudiants ont … (classer).",
-      "a": "classées",
-      "e": "COD avant : accord ; COD après : forme de base.",
-      "o": []
+      "t": "compare",
+      "p": "Le lecteur a relu le manuscrit. → Le manuscrit que le lecteur a …",
+      "a": "relu",
+      "e": "Le lecteur a relu quoi ? Le manuscrit. COD placé avant : accord avec le manuscrit.",
+      "o": [
+        "relu",
+        "relue",
+        "relus",
+        "relues"
+      ],
+      "after": [
+        "Le lecteur a",
+        "relu",
+        "le manuscrit."
+      ],
+      "before": [
+        "Le manuscrit que",
+        "le lecteur a",
+        "relu"
+      ],
+      "base": "relu",
+      "agreed": "relu"
     },
     {
       "id": 227,
       "u": 15,
       "series": 0,
-      "t": "input",
-      "p": "Le lecteur a … (relire) le manuscrit.",
-      "a": "relu",
-      "e": "COD avant : accord ; COD après : forme de base.",
-      "o": []
+      "t": "compare",
+      "p": "Les écrivaines ont étudié les poèmes. → Les poèmes que les écrivaines ont …",
+      "a": "étudiés",
+      "e": "Les écrivaines ont étudié quoi ? Les poèmes. COD placé avant : accord avec les poèmes.",
+      "o": [
+        "étudié",
+        "étudiée",
+        "étudiés",
+        "étudiées"
+      ],
+      "after": [
+        "Les écrivaines ont",
+        "étudié",
+        "les poèmes."
+      ],
+      "before": [
+        "Les poèmes que",
+        "les écrivaines ont",
+        "étudiés"
+      ],
+      "base": "étudié",
+      "agreed": "étudiés"
     },
     {
       "id": 228,
       "u": 15,
       "series": 0,
-      "t": "input",
-      "p": "Les poèmes que les écrivaines ont … (étudier).",
-      "a": "étudiés",
-      "e": "COD avant : accord ; COD après : forme de base.",
-      "o": []
+      "t": "compare",
+      "p": "Le professeur a écrit la préface. → La préface que le professeur a …",
+      "a": "écrite",
+      "e": "Le professeur a écrit quoi ? La préface. COD placé avant : accord avec la préface.",
+      "o": [
+        "écrit",
+        "écrite",
+        "écrits",
+        "écrites"
+      ],
+      "after": [
+        "Le professeur a",
+        "écrit",
+        "la préface."
+      ],
+      "before": [
+        "La préface que",
+        "le professeur a",
+        "écrite"
+      ],
+      "base": "écrit",
+      "agreed": "écrite"
     },
     {
       "id": 229,
       "u": 15,
       "series": 0,
-      "t": "input",
-      "p": "Le professeur a … (écrire) la préface.",
-      "a": "écrit",
-      "e": "COD avant : accord ; COD après : forme de base.",
-      "o": []
+      "t": "compare",
+      "p": "Les étudiantes ont choisi les nouvelles. → Les nouvelles que les étudiantes ont …",
+      "a": "choisies",
+      "e": "Les étudiantes ont choisi quoi ? Les nouvelles. COD placé avant : accord avec les nouvelles.",
+      "o": [
+        "choisi",
+        "choisie",
+        "choisis",
+        "choisies"
+      ],
+      "after": [
+        "Les étudiantes ont",
+        "choisi",
+        "les nouvelles."
+      ],
+      "before": [
+        "Les nouvelles que",
+        "les étudiantes ont",
+        "choisies"
+      ],
+      "base": "choisi",
+      "agreed": "choisies"
     },
     {
       "id": 230,
       "u": 15,
       "series": 1,
-      "t": "input",
-      "p": "Les nouvelles que les correctrices ont … (lire).",
-      "a": "lues",
-      "e": "COD avant : accord ; COD après : forme de base.",
-      "o": []
+      "t": "compare",
+      "p": "Le critique a retenu les hypothèses. → Les hypothèses que le critique a …",
+      "a": "retenues",
+      "e": "Le critique a retenu quoi ? Les hypothèses. COD placé avant : accord avec les hypothèses.",
+      "o": [
+        "retenu",
+        "retenue",
+        "retenus",
+        "retenues"
+      ],
+      "after": [
+        "Le critique a",
+        "retenu",
+        "les hypothèses."
+      ],
+      "before": [
+        "Les hypothèses que",
+        "le critique a",
+        "retenues"
+      ],
+      "base": "retenu",
+      "agreed": "retenues"
     },
     {
       "id": 231,
       "u": 15,
       "series": 1,
-      "t": "input",
-      "p": "La romancière a … (ouvrir) le dossier.",
-      "a": "ouvert",
-      "e": "COD avant : accord ; COD après : forme de base.",
-      "o": []
+      "t": "compare",
+      "p": "La bibliothécaire a classé les archives. → Les archives que la bibliothécaire a …",
+      "a": "classées",
+      "e": "La bibliothécaire a classé quoi ? Les archives. COD placé avant : accord avec les archives.",
+      "o": [
+        "classé",
+        "classée",
+        "classés",
+        "classées"
+      ],
+      "after": [
+        "La bibliothécaire a",
+        "classé",
+        "les archives."
+      ],
+      "before": [
+        "Les archives que",
+        "la bibliothécaire a",
+        "classées"
+      ],
+      "base": "classé",
+      "agreed": "classées"
     },
     {
       "id": 232,
       "u": 15,
       "series": 1,
-      "t": "input",
-      "p": "Les passages que les chercheurs ont … (choisir).",
-      "a": "choisis",
-      "e": "COD avant : accord ; COD après : forme de base.",
-      "o": []
+      "t": "compare",
+      "p": "Les historiens ont consulté les documents. → Les documents que les historiens ont …",
+      "a": "consultés",
+      "e": "Les historiens ont consulté quoi ? Les documents. COD placé avant : accord avec les documents.",
+      "o": [
+        "consulté",
+        "consultée",
+        "consultés",
+        "consultées"
+      ],
+      "after": [
+        "Les historiens ont",
+        "consulté",
+        "les documents."
+      ],
+      "before": [
+        "Les documents que",
+        "les historiens ont",
+        "consultés"
+      ],
+      "base": "consulté",
+      "agreed": "consultés"
     },
     {
       "id": 233,
       "u": 15,
       "series": 1,
-      "t": "input",
-      "p": "Le critique a … (retenir) la citation.",
-      "a": "retenu",
-      "e": "COD avant : accord ; COD après : forme de base.",
-      "o": []
+      "t": "compare",
+      "p": "La lectrice a ouvert la revue. → La revue que la lectrice a …",
+      "a": "ouverte",
+      "e": "La lectrice a ouvert quoi ? La revue. COD placé avant : accord avec la revue.",
+      "o": [
+        "ouvert",
+        "ouverte",
+        "ouverts",
+        "ouvertes"
+      ],
+      "after": [
+        "La lectrice a",
+        "ouvert",
+        "la revue."
+      ],
+      "before": [
+        "La revue que",
+        "la lectrice a",
+        "ouverte"
+      ],
+      "base": "ouvert",
+      "agreed": "ouverte"
     },
     {
       "id": 234,
       "u": 15,
       "series": 1,
-      "t": "input",
-      "p": "Les hypothèses que les lectrices ont … (formuler).",
-      "a": "formulées",
-      "e": "COD avant : accord ; COD après : forme de base.",
-      "o": []
+      "t": "compare",
+      "p": "Les correcteurs ont signalé les erreurs. → Les erreurs que les correcteurs ont …",
+      "a": "signalées",
+      "e": "Les correcteurs ont signalé quoi ? Les erreurs. COD placé avant : accord avec les erreurs.",
+      "o": [
+        "signalé",
+        "signalée",
+        "signalés",
+        "signalées"
+      ],
+      "after": [
+        "Les correcteurs ont",
+        "signalé",
+        "les erreurs."
+      ],
+      "before": [
+        "Les erreurs que",
+        "les correcteurs ont",
+        "signalées"
+      ],
+      "base": "signalé",
+      "agreed": "signalées"
     },
     {
       "id": 235,
       "u": 15,
       "series": 2,
-      "t": "input",
-      "p": "La traductrice a … (traduire) le chapitre.",
-      "a": "traduit",
-      "e": "COD avant : accord ; COD après : forme de base.",
-      "o": []
+      "t": "compare",
+      "p": "Le narrateur a évoqué les souvenirs. → Les souvenirs que le narrateur a …",
+      "a": "évoqués",
+      "e": "Le narrateur a évoqué quoi ? Les souvenirs. COD placé avant : accord avec les souvenirs.",
+      "o": [
+        "évoqué",
+        "évoquée",
+        "évoqués",
+        "évoquées"
+      ],
+      "after": [
+        "Le narrateur a",
+        "évoqué",
+        "les souvenirs."
+      ],
+      "before": [
+        "Les souvenirs que",
+        "le narrateur a",
+        "évoqués"
+      ],
+      "base": "évoqué",
+      "agreed": "évoqués"
     },
     {
       "id": 236,
       "u": 15,
       "series": 2,
-      "t": "input",
-      "p": "Les documents que les archivistes ont … (conserver).",
-      "a": "conservés",
-      "e": "COD avant : accord ; COD après : forme de base.",
-      "o": []
+      "t": "compare",
+      "p": "La romancière a décrit la ville. → La ville que la romancière a …",
+      "a": "décrite",
+      "e": "La romancière a décrit quoi ? La ville. COD placé avant : accord avec la ville.",
+      "o": [
+        "décrit",
+        "décrite",
+        "décrits",
+        "décrites"
+      ],
+      "after": [
+        "La romancière a",
+        "décrit",
+        "la ville."
+      ],
+      "before": [
+        "La ville que",
+        "la romancière a",
+        "décrite"
+      ],
+      "base": "décrit",
+      "agreed": "décrite"
     },
     {
       "id": 237,
       "u": 15,
       "series": 2,
-      "t": "input",
-      "p": "Le doctorant a … (corriger) la conclusion.",
-      "a": "corrigé",
-      "e": "COD avant : accord ; COD après : forme de base.",
-      "o": []
+      "t": "compare",
+      "p": "Les chercheurs ont traduit les inscriptions. → Les inscriptions que les chercheurs ont …",
+      "a": "traduites",
+      "e": "Les chercheurs ont traduit quoi ? Les inscriptions. COD placé avant : accord avec les inscriptions.",
+      "o": [
+        "traduit",
+        "traduite",
+        "traduits",
+        "traduites"
+      ],
+      "after": [
+        "Les chercheurs ont",
+        "traduit",
+        "les inscriptions."
+      ],
+      "before": [
+        "Les inscriptions que",
+        "les chercheurs ont",
+        "traduites"
+      ],
+      "base": "traduit",
+      "agreed": "traduites"
     },
     {
       "id": 238,
       "u": 15,
       "series": 2,
-      "t": "input",
-      "p": "Les références que les étudiantes ont … (vérifier).",
-      "a": "vérifiées",
-      "e": "COD avant : accord ; COD après : forme de base.",
-      "o": []
+      "t": "compare",
+      "p": "La documentaliste a retrouvé les photographies. → Les photographies que la documentaliste a …",
+      "a": "retrouvées",
+      "e": "La documentaliste a retrouvé quoi ? Les photographies. COD placé avant : accord avec les photographies.",
+      "o": [
+        "retrouvé",
+        "retrouvée",
+        "retrouvés",
+        "retrouvées"
+      ],
+      "after": [
+        "La documentaliste a",
+        "retrouvé",
+        "les photographies."
+      ],
+      "before": [
+        "Les photographies que",
+        "la documentaliste a",
+        "retrouvées"
+      ],
+      "base": "retrouvé",
+      "agreed": "retrouvées"
     },
     {
       "id": 239,
       "u": 15,
       "series": 2,
-      "t": "input",
-      "p": "La bibliothécaire a … (publier) le texte.",
-      "a": "publié",
-      "e": "COD avant : accord ; COD après : forme de base.",
-      "o": []
+      "t": "compare",
+      "p": "Les étudiants ont appris la règle. → La règle que les étudiants ont …",
+      "a": "apprise",
+      "e": "Les étudiants ont appris quoi ? La règle. COD placé avant : accord avec la règle.",
+      "o": [
+        "appris",
+        "apprise",
+        "appriss",
+        "apprises"
+      ],
+      "after": [
+        "Les étudiants ont",
+        "appris",
+        "la règle."
+      ],
+      "before": [
+        "La règle que",
+        "les étudiants ont",
+        "apprise"
+      ],
+      "base": "appris",
+      "agreed": "apprise"
     },
     {
       "id": 240,
       "u": 16,
       "series": 0,
       "t": "input",
-      "p": "La chercheuse a rédigé la lettre. → La lettre que la chercheuse a …",
+      "p": "La lettre que la chercheuse a … (rédiger).",
       "a": "rédigée",
-      "e": "Le COD la lettre précède maintenant le participe.",
-      "o": []
+      "e": "La chercheuse a rédigé quoi ? La lettre. COD avant : accord.",
+      "o": [],
+      "guide": "La chercheuse a rédigé quoi ? → la lettre · COD avant"
     },
     {
       "id": 241,
       "u": 16,
       "series": 0,
       "t": "input",
-      "p": "Les étudiants ont classé les archives. → Les archives que les étudiants ont …",
-      "a": "classées",
-      "e": "Le COD les archives précède maintenant le participe.",
-      "o": []
+      "p": "Le lecteur a … le manuscrit. (relire)",
+      "a": "relu",
+      "e": "Le lecteur a relu quoi ? Le manuscrit. COD après : forme de base.",
+      "o": [],
+      "guide": "Le lecteur a relu quoi ? → le manuscrit · COD après"
     },
     {
       "id": 242,
       "u": 16,
       "series": 0,
       "t": "input",
-      "p": "Le lecteur a relu le manuscrit. → Le manuscrit que le lecteur a …",
-      "a": "relu",
-      "e": "Le COD le manuscrit précède maintenant le participe.",
-      "o": []
+      "p": "Les poèmes que les écrivaines ont … (étudier).",
+      "a": "étudiés",
+      "e": "Les écrivaines ont étudié quoi ? Les poèmes. COD avant : accord.",
+      "o": [],
+      "guide": "Les écrivaines ont étudié quoi ? → les poèmes · COD avant"
     },
     {
       "id": 243,
       "u": 16,
       "series": 0,
       "t": "input",
-      "p": "Les écrivaines ont étudié les poèmes. → Les poèmes que les écrivaines ont …",
-      "a": "étudiés",
-      "e": "Le COD les poèmes précède maintenant le participe.",
-      "o": []
+      "p": "Le professeur a … la préface. (écrire)",
+      "a": "écrit",
+      "e": "Le professeur a écrit quoi ? La préface. COD après : forme de base.",
+      "o": [],
+      "guide": "Le professeur a écrit quoi ? → la préface · COD après"
     },
     {
       "id": 244,
       "u": 16,
       "series": 0,
       "t": "input",
-      "p": "Le professeur a écrit la préface. → La préface que le professeur a …",
-      "a": "écrite",
-      "e": "Le COD la préface précède maintenant le participe.",
-      "o": []
+      "p": "Les nouvelles que les étudiantes ont … (choisir).",
+      "a": "choisies",
+      "e": "Les étudiantes ont choisi quoi ? Les nouvelles. COD avant : accord.",
+      "o": [],
+      "guide": "Les étudiantes ont choisi quoi ? → les nouvelles · COD avant"
     },
     {
       "id": 245,
       "u": 16,
       "series": 1,
       "t": "input",
-      "p": "Les correctrices ont lu les nouvelles. → Les nouvelles que les correctrices ont …",
-      "a": "lues",
-      "e": "Le COD les nouvelles précède maintenant le participe.",
-      "o": []
+      "p": "Le critique a … les hypothèses. (retenir)",
+      "a": "retenu",
+      "e": "Le critique a retenu quoi ? Les hypothèses. COD après : forme de base.",
+      "o": [],
+      "guide": "Le critique a retenu quoi ? → les hypothèses · COD après"
     },
     {
       "id": 246,
       "u": 16,
       "series": 1,
       "t": "input",
-      "p": "La romancière a ouvert le dossier. → Le dossier que la romancière a …",
-      "a": "ouvert",
-      "e": "Le COD le dossier précède maintenant le participe.",
-      "o": []
+      "p": "Les archives que la bibliothécaire a … (classer).",
+      "a": "classées",
+      "e": "La bibliothécaire a classé quoi ? Les archives. COD avant : accord.",
+      "o": [],
+      "guide": "La bibliothécaire a classé quoi ? → les archives · COD avant"
     },
     {
       "id": 247,
       "u": 16,
       "series": 1,
       "t": "input",
-      "p": "Les chercheurs ont choisi les passages. → Les passages que les chercheurs ont …",
-      "a": "choisis",
-      "e": "Le COD les passages précède maintenant le participe.",
-      "o": []
+      "p": "Les historiens ont … les documents. (consulter)",
+      "a": "consulté",
+      "e": "Les historiens ont consulté quoi ? Les documents. COD après : forme de base.",
+      "o": [],
+      "guide": "Les historiens ont consulté quoi ? → les documents · COD après"
     },
     {
       "id": 248,
       "u": 16,
       "series": 1,
       "t": "input",
-      "p": "Le critique a retenu la citation. → La citation que le critique a …",
-      "a": "retenue",
-      "e": "Le COD la citation précède maintenant le participe.",
-      "o": []
+      "p": "La revue que la lectrice a … (ouvrir).",
+      "a": "ouverte",
+      "e": "La lectrice a ouvert quoi ? La revue. COD avant : accord.",
+      "o": [],
+      "guide": "La lectrice a ouvert quoi ? → la revue · COD avant"
     },
     {
       "id": 249,
       "u": 16,
       "series": 1,
       "t": "input",
-      "p": "Les lectrices ont formulé les hypothèses. → Les hypothèses que les lectrices ont …",
-      "a": "formulées",
-      "e": "Le COD les hypothèses précède maintenant le participe.",
-      "o": []
+      "p": "Les correcteurs ont … les erreurs. (signaler)",
+      "a": "signalé",
+      "e": "Les correcteurs ont signalé quoi ? Les erreurs. COD après : forme de base.",
+      "o": [],
+      "guide": "Les correcteurs ont signalé quoi ? → les erreurs · COD après"
     },
     {
       "id": 250,
       "u": 16,
       "series": 2,
       "t": "input",
-      "p": "La traductrice a traduit le chapitre. → Le chapitre que la traductrice a …",
-      "a": "traduit",
-      "e": "Le COD le chapitre précède maintenant le participe.",
-      "o": []
+      "p": "Les souvenirs que le narrateur a … (évoquer).",
+      "a": "évoqués",
+      "e": "Le narrateur a évoqué quoi ? Les souvenirs. COD avant : accord.",
+      "o": [],
+      "guide": "Le narrateur a évoqué quoi ? → les souvenirs · COD avant"
     },
     {
       "id": 251,
       "u": 16,
       "series": 2,
       "t": "input",
-      "p": "Les archivistes ont conservé les documents. → Les documents que les archivistes ont …",
-      "a": "conservés",
-      "e": "Le COD les documents précède maintenant le participe.",
-      "o": []
+      "p": "La romancière a … la ville. (décrire)",
+      "a": "décrit",
+      "e": "La romancière a décrit quoi ? La ville. COD après : forme de base.",
+      "o": [],
+      "guide": "La romancière a décrit quoi ? → la ville · COD après"
     },
     {
       "id": 252,
       "u": 16,
       "series": 2,
       "t": "input",
-      "p": "Le doctorant a corrigé la conclusion. → La conclusion que le doctorant a …",
-      "a": "corrigée",
-      "e": "Le COD la conclusion précède maintenant le participe.",
-      "o": []
+      "p": "Les inscriptions que les chercheurs ont … (traduire).",
+      "a": "traduites",
+      "e": "Les chercheurs ont traduit quoi ? Les inscriptions. COD avant : accord.",
+      "o": [],
+      "guide": "Les chercheurs ont traduit quoi ? → les inscriptions · COD avant"
     },
     {
       "id": 253,
       "u": 16,
       "series": 2,
       "t": "input",
-      "p": "Les étudiantes ont vérifié les références. → Les références que les étudiantes ont …",
-      "a": "vérifiées",
-      "e": "Le COD les références précède maintenant le participe.",
-      "o": []
+      "p": "La documentaliste a … les photographies. (retrouver)",
+      "a": "retrouvé",
+      "e": "La documentaliste a retrouvé quoi ? Les photographies. COD après : forme de base.",
+      "o": [],
+      "guide": "La documentaliste a retrouvé quoi ? → les photographies · COD après"
     },
     {
       "id": 254,
       "u": 16,
       "series": 2,
       "t": "input",
-      "p": "La bibliothécaire a publié le texte. → Le texte que la bibliothécaire a …",
-      "a": "publié",
-      "e": "Le COD le texte précède maintenant le participe.",
-      "o": []
+      "p": "La règle que les étudiants ont … (apprendre).",
+      "a": "apprise",
+      "e": "Les étudiants ont appris quoi ? La règle. COD avant : accord.",
+      "o": [],
+      "guide": "Les étudiants ont appris quoi ? → la règle · COD avant"
     },
     {
       "id": 255,
       "u": 17,
       "series": 0,
-      "t": "choice",
-      "p": "La chercheuse a rédigé la lettre.",
-      "a": "COD après",
-      "e": "Le COD détermine la règle, non le sujet.",
-      "o": [
-        "Sujet",
-        "COD avant",
-        "COD après"
-      ]
+      "t": "input",
+      "p": "La chercheuse a … la lettre. (rédiger)",
+      "a": "rédigé",
+      "e": "La chercheuse a rédigé quoi ? La lettre. COD après : forme de base.",
+      "o": []
     },
     {
       "id": 256,
       "u": 17,
       "series": 0,
-      "t": "choice",
-      "p": "Les archives que les étudiants ont classées.",
-      "a": "COD avant",
-      "e": "Le COD détermine la règle, non le sujet.",
-      "o": [
-        "Sujet",
-        "COD avant",
-        "COD après"
-      ]
+      "t": "input",
+      "p": "Le manuscrit que le lecteur a … (relire).",
+      "a": "relu",
+      "e": "Le lecteur a relu quoi ? Le manuscrit. COD avant : accord.",
+      "o": []
     },
     {
       "id": 257,
       "u": 17,
       "series": 0,
-      "t": "choice",
-      "p": "Le lecteur a relu le manuscrit.",
-      "a": "COD après",
-      "e": "Le COD détermine la règle, non le sujet.",
-      "o": [
-        "Sujet",
-        "COD avant",
-        "COD après"
-      ]
+      "t": "input",
+      "p": "Les écrivaines ont … les poèmes. (étudier)",
+      "a": "étudié",
+      "e": "Les écrivaines ont étudié quoi ? Les poèmes. COD après : forme de base.",
+      "o": []
     },
     {
       "id": 258,
       "u": 17,
       "series": 0,
-      "t": "choice",
-      "p": "Les poèmes que les écrivaines ont étudiés.",
-      "a": "COD avant",
-      "e": "Le COD détermine la règle, non le sujet.",
-      "o": [
-        "Sujet",
-        "COD avant",
-        "COD après"
-      ]
+      "t": "input",
+      "p": "La préface que le professeur a … (écrire).",
+      "a": "écrite",
+      "e": "Le professeur a écrit quoi ? La préface. COD avant : accord.",
+      "o": []
     },
     {
       "id": 259,
       "u": 17,
       "series": 0,
-      "t": "choice",
-      "p": "Le professeur a écrit la préface.",
-      "a": "COD après",
-      "e": "Le COD détermine la règle, non le sujet.",
-      "o": [
-        "Sujet",
-        "COD avant",
-        "COD après"
-      ]
+      "t": "input",
+      "p": "Les étudiantes ont … les nouvelles. (choisir)",
+      "a": "choisi",
+      "e": "Les étudiantes ont choisi quoi ? Les nouvelles. COD après : forme de base.",
+      "o": []
     },
     {
       "id": 260,
       "u": 17,
       "series": 1,
-      "t": "choice",
-      "p": "Les nouvelles que les correctrices ont lues.",
-      "a": "COD avant",
-      "e": "Le COD détermine la règle, non le sujet.",
-      "o": [
-        "Sujet",
-        "COD avant",
-        "COD après"
-      ]
+      "t": "input",
+      "p": "Les hypothèses que le critique a … (retenir).",
+      "a": "retenues",
+      "e": "Le critique a retenu quoi ? Les hypothèses. COD avant : accord.",
+      "o": []
     },
     {
       "id": 261,
       "u": 17,
       "series": 1,
-      "t": "choice",
-      "p": "La romancière a ouvert le dossier.",
-      "a": "COD après",
-      "e": "Le COD détermine la règle, non le sujet.",
-      "o": [
-        "Sujet",
-        "COD avant",
-        "COD après"
-      ]
+      "t": "input",
+      "p": "La bibliothécaire a … les archives. (classer)",
+      "a": "classé",
+      "e": "La bibliothécaire a classé quoi ? Les archives. COD après : forme de base.",
+      "o": []
     },
     {
       "id": 262,
       "u": 17,
       "series": 1,
-      "t": "choice",
-      "p": "Les passages que les chercheurs ont choisis.",
-      "a": "COD avant",
-      "e": "Le COD détermine la règle, non le sujet.",
-      "o": [
-        "Sujet",
-        "COD avant",
-        "COD après"
-      ]
+      "t": "input",
+      "p": "Les documents que les historiens ont … (consulter).",
+      "a": "consultés",
+      "e": "Les historiens ont consulté quoi ? Les documents. COD avant : accord.",
+      "o": []
     },
     {
       "id": 263,
       "u": 17,
       "series": 1,
-      "t": "choice",
-      "p": "Le critique a retenu la citation.",
-      "a": "COD après",
-      "e": "Le COD détermine la règle, non le sujet.",
-      "o": [
-        "Sujet",
-        "COD avant",
-        "COD après"
-      ]
+      "t": "input",
+      "p": "La lectrice a … la revue. (ouvrir)",
+      "a": "ouvert",
+      "e": "La lectrice a ouvert quoi ? La revue. COD après : forme de base.",
+      "o": []
     },
     {
       "id": 264,
       "u": 17,
       "series": 1,
-      "t": "choice",
-      "p": "Les hypothèses que les lectrices ont formulées.",
-      "a": "COD avant",
-      "e": "Le COD détermine la règle, non le sujet.",
-      "o": [
-        "Sujet",
-        "COD avant",
-        "COD après"
-      ]
+      "t": "input",
+      "p": "Les erreurs que les correcteurs ont … (signaler).",
+      "a": "signalées",
+      "e": "Les correcteurs ont signalé quoi ? Les erreurs. COD avant : accord.",
+      "o": []
     },
     {
       "id": 265,
       "u": 17,
       "series": 2,
-      "t": "choice",
-      "p": "La traductrice a traduit le chapitre.",
-      "a": "COD après",
-      "e": "Le COD détermine la règle, non le sujet.",
-      "o": [
-        "Sujet",
-        "COD avant",
-        "COD après"
-      ]
+      "t": "input",
+      "p": "Le narrateur a … les souvenirs. (évoquer)",
+      "a": "évoqué",
+      "e": "Le narrateur a évoqué quoi ? Les souvenirs. COD après : forme de base.",
+      "o": []
     },
     {
       "id": 266,
       "u": 17,
       "series": 2,
-      "t": "choice",
-      "p": "Les documents que les archivistes ont conservés.",
-      "a": "COD avant",
-      "e": "Le COD détermine la règle, non le sujet.",
-      "o": [
-        "Sujet",
-        "COD avant",
-        "COD après"
-      ]
+      "t": "input",
+      "p": "La ville que la romancière a … (décrire).",
+      "a": "décrite",
+      "e": "La romancière a décrit quoi ? La ville. COD avant : accord.",
+      "o": []
     },
     {
       "id": 267,
       "u": 17,
       "series": 2,
-      "t": "choice",
-      "p": "Le doctorant a corrigé la conclusion.",
-      "a": "COD après",
-      "e": "Le COD détermine la règle, non le sujet.",
-      "o": [
-        "Sujet",
-        "COD avant",
-        "COD après"
-      ]
+      "t": "input",
+      "p": "Les chercheurs ont … les inscriptions. (traduire)",
+      "a": "traduit",
+      "e": "Les chercheurs ont traduit quoi ? Les inscriptions. COD après : forme de base.",
+      "o": []
     },
     {
       "id": 268,
       "u": 17,
       "series": 2,
-      "t": "choice",
-      "p": "Les références que les étudiantes ont vérifiées.",
-      "a": "COD avant",
-      "e": "Le COD détermine la règle, non le sujet.",
-      "o": [
-        "Sujet",
-        "COD avant",
-        "COD après"
-      ]
+      "t": "input",
+      "p": "Les photographies que la documentaliste a … (retrouver).",
+      "a": "retrouvées",
+      "e": "La documentaliste a retrouvé quoi ? Les photographies. COD avant : accord.",
+      "o": []
     },
     {
       "id": 269,
       "u": 17,
       "series": 2,
-      "t": "choice",
-      "p": "La bibliothécaire a publié le texte.",
-      "a": "COD après",
-      "e": "Le COD détermine la règle, non le sujet.",
-      "o": [
-        "Sujet",
-        "COD avant",
-        "COD après"
-      ]
+      "t": "input",
+      "p": "Les étudiants ont … la règle. (apprendre)",
+      "a": "appris",
+      "e": "Les étudiants ont appris quoi ? La règle. COD après : forme de base.",
+      "o": []
     },
     {
       "id": 270,
       "u": 18,
       "series": 0,
       "t": "hunt",
-      "p": "La lettre que la chercheuse a rédigée.",
-      "a": [],
-      "e": "La lettre que la chercheuse a rédigée.",
+      "p": "La lettre que la chercheuse a rédigé fait partie du corpus.",
+      "a": [
+        6
+      ],
+      "e": "La lettre que la chercheuse a rédigée fait partie du corpus.",
       "o": []
     },
     {
@@ -3876,11 +4255,9 @@
       "u": 18,
       "series": 0,
       "t": "hunt",
-      "p": "Les archives que les étudiants ont classé.",
-      "a": [
-        6
-      ],
-      "e": "Les archives que les étudiants ont classées.",
+      "p": "Le manuscrit que le lecteur a relu fait partie du corpus.",
+      "a": [],
+      "e": "Le manuscrit que le lecteur a relu fait partie du corpus.",
       "o": []
     },
     {
@@ -3888,11 +4265,11 @@
       "u": 18,
       "series": 0,
       "t": "hunt",
-      "p": "Le manuscrit que le lecteur a relue.",
+      "p": "Les poèmes que les écrivaines ont étudié font partie du corpus.",
       "a": [
         6
       ],
-      "e": "Le manuscrit que le lecteur a relu.",
+      "e": "Les poèmes que les écrivaines ont étudiés font partie du corpus.",
       "o": []
     },
     {
@@ -3900,9 +4277,9 @@
       "u": 18,
       "series": 0,
       "t": "hunt",
-      "p": "Les poèmes que les écrivaines ont étudiés.",
+      "p": "La préface que le professeur a écrite fait partie du corpus.",
       "a": [],
-      "e": "Les poèmes que les écrivaines ont étudiés.",
+      "e": "La préface que le professeur a écrite fait partie du corpus.",
       "o": []
     },
     {
@@ -3910,11 +4287,11 @@
       "u": 18,
       "series": 0,
       "t": "hunt",
-      "p": "La préface que le professeur a écrit.",
+      "p": "Les nouvelles que les étudiantes ont choisi font partie du corpus.",
       "a": [
         6
       ],
-      "e": "La préface que le professeur a écrite.",
+      "e": "Les nouvelles que les étudiantes ont choisies font partie du corpus.",
       "o": []
     },
     {
@@ -3922,11 +4299,9 @@
       "u": 18,
       "series": 1,
       "t": "hunt",
-      "p": "Les nouvelles que les correctrices ont lu.",
-      "a": [
-        6
-      ],
-      "e": "Les nouvelles que les correctrices ont lues.",
+      "p": "Les hypothèses que le critique a retenues font partie du corpus.",
+      "a": [],
+      "e": "Les hypothèses que le critique a retenues font partie du corpus.",
       "o": []
     },
     {
@@ -3934,9 +4309,11 @@
       "u": 18,
       "series": 1,
       "t": "hunt",
-      "p": "Le dossier que la romancière a ouvert.",
-      "a": [],
-      "e": "Le dossier que la romancière a ouvert.",
+      "p": "Les archives que la bibliothécaire a classé font partie du corpus.",
+      "a": [
+        6
+      ],
+      "e": "Les archives que la bibliothécaire a classées font partie du corpus.",
       "o": []
     },
     {
@@ -3944,11 +4321,9 @@
       "u": 18,
       "series": 1,
       "t": "hunt",
-      "p": "Les passages que les chercheurs ont choisi.",
-      "a": [
-        6
-      ],
-      "e": "Les passages que les chercheurs ont choisis.",
+      "p": "Les documents que les historiens ont consultés font partie du corpus.",
+      "a": [],
+      "e": "Les documents que les historiens ont consultés font partie du corpus.",
       "o": []
     },
     {
@@ -3956,11 +4331,11 @@
       "u": 18,
       "series": 1,
       "t": "hunt",
-      "p": "La citation que le critique a retenu.",
+      "p": "La revue que la lectrice a ouvert fait partie du corpus.",
       "a": [
         6
       ],
-      "e": "La citation que le critique a retenue.",
+      "e": "La revue que la lectrice a ouverte fait partie du corpus.",
       "o": []
     },
     {
@@ -3968,9 +4343,9 @@
       "u": 18,
       "series": 1,
       "t": "hunt",
-      "p": "Les hypothèses que les lectrices ont formulées.",
+      "p": "Les erreurs que les correcteurs ont signalées font partie du corpus.",
       "a": [],
-      "e": "Les hypothèses que les lectrices ont formulées.",
+      "e": "Les erreurs que les correcteurs ont signalées font partie du corpus.",
       "o": []
     },
     {
@@ -3978,11 +4353,11 @@
       "u": 18,
       "series": 2,
       "t": "hunt",
-      "p": "Le chapitre que la traductrice a traduite.",
+      "p": "Les souvenirs que le narrateur a évoqué font partie du corpus.",
       "a": [
         6
       ],
-      "e": "Le chapitre que la traductrice a traduit.",
+      "e": "Les souvenirs que le narrateur a évoqués font partie du corpus.",
       "o": []
     },
     {
@@ -3990,11 +4365,9 @@
       "u": 18,
       "series": 2,
       "t": "hunt",
-      "p": "Les documents que les archivistes ont conservé.",
-      "a": [
-        6
-      ],
-      "e": "Les documents que les archivistes ont conservés.",
+      "p": "La ville que la romancière a décrite fait partie du corpus.",
+      "a": [],
+      "e": "La ville que la romancière a décrite fait partie du corpus.",
       "o": []
     },
     {
@@ -4002,9 +4375,11 @@
       "u": 18,
       "series": 2,
       "t": "hunt",
-      "p": "La conclusion que le doctorant a corrigée.",
-      "a": [],
-      "e": "La conclusion que le doctorant a corrigée.",
+      "p": "Les inscriptions que les chercheurs ont traduit font partie du corpus.",
+      "a": [
+        6
+      ],
+      "e": "Les inscriptions que les chercheurs ont traduites font partie du corpus.",
       "o": []
     },
     {
@@ -4012,11 +4387,9 @@
       "u": 18,
       "series": 2,
       "t": "hunt",
-      "p": "Les références que les étudiantes ont vérifié.",
-      "a": [
-        6
-      ],
-      "e": "Les références que les étudiantes ont vérifiées.",
+      "p": "Les photographies que la documentaliste a retrouvées font partie du corpus.",
+      "a": [],
+      "e": "Les photographies que la documentaliste a retrouvées font partie du corpus.",
       "o": []
     },
     {
@@ -4024,185 +4397,205 @@
       "u": 18,
       "series": 2,
       "t": "hunt",
-      "p": "Le texte que la bibliothécaire a publiée.",
+      "p": "La règle que les étudiants ont appris fait partie du corpus.",
       "a": [
         6
       ],
-      "e": "Le texte que la bibliothécaire a publié.",
+      "e": "La règle que les étudiants ont apprise fait partie du corpus.",
       "o": []
     },
     {
       "id": 285,
       "u": 19,
       "series": 0,
-      "t": "word",
-      "p": "La chercheuse a rédigé la lettre.",
-      "a": [
-        5
-      ],
-      "e": "La chercheuse a rédigé quoi ? la lettre.",
+      "t": "input",
+      "p": "La lettre que la chercheuse a … (rédiger).",
+      "a": "rédigée",
+      "e": "La chercheuse a rédigé quoi ? La lettre. COD avant : accord.",
       "o": [],
-      "alternatives": []
+      "instruction": "Écrivez le participe passé correctement accordé."
     },
     {
       "id": 286,
       "u": 19,
       "series": 0,
-      "t": "input",
-      "p": "Les archives que les étudiants ont … (classer).",
-      "a": "classées",
-      "e": "COD placé avant.",
-      "o": []
+      "t": "hunt",
+      "p": "Le lecteur a relu le manuscrit.",
+      "a": [],
+      "e": "Le lecteur a relu le manuscrit.",
+      "o": [],
+      "instruction": "Cliquez sur le participe fautif ou choisissez « Aucune erreur »."
     },
     {
       "id": 287,
       "u": 19,
       "series": 0,
-      "t": "input",
-      "p": "Le manuscrit que le lecteur a … (relire).",
-      "a": "relu",
-      "e": "COD placé avant.",
-      "o": []
+      "t": "choice",
+      "p": "Les écrivaines ont étudié les poèmes.",
+      "a": "Après",
+      "e": "Les écrivaines ont étudié quoi ? Les poèmes. COD après.",
+      "o": [
+        "Avant",
+        "Après",
+        "Absent"
+      ],
+      "instruction": "Indiquez la position du COD par rapport au participe."
     },
     {
       "id": 288,
       "u": 19,
       "series": 0,
-      "t": "word",
-      "p": "Les poèmes, les écrivaines les ont étudiés.",
-      "a": [
-        4
-      ],
-      "e": "Le pronom est le COD ; il reprend les poèmes. Le nom référent est également accepté.",
+      "t": "input",
+      "p": "La préface que le professeur a … (écrire).",
+      "a": "écrite",
+      "e": "Le professeur a écrit quoi ? La préface. COD avant : accord.",
       "o": [],
-      "alternatives": [
-        [
-          1
-        ]
-      ]
+      "instruction": "Écrivez le participe passé correctement accordé."
     },
     {
       "id": 289,
       "u": 19,
       "series": 0,
-      "t": "input",
-      "p": "La préface que le professeur a … (écrire).",
-      "a": "écrite",
-      "e": "COD placé avant.",
-      "o": []
+      "t": "hunt",
+      "p": "Les étudiantes ont choisies les nouvelles.",
+      "a": [
+        3
+      ],
+      "e": "Les étudiantes ont choisi les nouvelles.",
+      "o": [],
+      "instruction": "Cliquez sur le participe fautif ou choisissez « Aucune erreur »."
     },
     {
       "id": 290,
       "u": 19,
       "series": 1,
-      "t": "input",
-      "p": "Les nouvelles que les correctrices ont … (lire).",
-      "a": "lues",
-      "e": "COD placé avant.",
-      "o": []
+      "t": "choice",
+      "p": "Le critique a retenu les hypothèses.",
+      "a": "Après",
+      "e": "Le critique a retenu quoi ? Les hypothèses. COD après.",
+      "o": [
+        "Avant",
+        "Après",
+        "Absent"
+      ],
+      "instruction": "Indiquez la position du COD par rapport au participe."
     },
     {
       "id": 291,
       "u": 19,
       "series": 1,
-      "t": "word",
-      "p": "La romancière a ouvert le dossier.",
-      "a": [
-        5
-      ],
-      "e": "La romancière a ouvert quoi ? le dossier.",
+      "t": "input",
+      "p": "Les archives que la bibliothécaire a … (classer).",
+      "a": "classées",
+      "e": "La bibliothécaire a classé quoi ? Les archives. COD avant : accord.",
       "o": [],
-      "alternatives": []
+      "instruction": "Écrivez le participe passé correctement accordé."
     },
     {
       "id": 292,
       "u": 19,
       "series": 1,
-      "t": "input",
-      "p": "Les passages que les chercheurs ont … (choisir).",
-      "a": "choisis",
-      "e": "COD placé avant.",
-      "o": []
+      "t": "hunt",
+      "p": "Les historiens ont consultés les documents.",
+      "a": [
+        3
+      ],
+      "e": "Les historiens ont consulté les documents.",
+      "o": [],
+      "instruction": "Cliquez sur le participe fautif ou choisissez « Aucune erreur »."
     },
     {
       "id": 293,
       "u": 19,
       "series": 1,
-      "t": "input",
-      "p": "La citation que le critique a … (retenir).",
-      "a": "retenue",
-      "e": "COD placé avant.",
-      "o": []
+      "t": "choice",
+      "p": "La lectrice a ouvert la revue.",
+      "a": "Après",
+      "e": "La lectrice a ouvert quoi ? La revue. COD après.",
+      "o": [
+        "Avant",
+        "Après",
+        "Absent"
+      ],
+      "instruction": "Indiquez la position du COD par rapport au participe."
     },
     {
       "id": 294,
       "u": 19,
       "series": 1,
-      "t": "word",
-      "p": "Les hypothèses, les lectrices les ont formulées.",
-      "a": [
-        4
-      ],
-      "e": "Le pronom est le COD ; il reprend les hypothèses. Le nom référent est également accepté.",
+      "t": "input",
+      "p": "Les erreurs que les correcteurs ont … (signaler).",
+      "a": "signalées",
+      "e": "Les correcteurs ont signalé quoi ? Les erreurs. COD avant : accord.",
       "o": [],
-      "alternatives": [
-        [
-          1
-        ]
-      ]
+      "instruction": "Écrivez le participe passé correctement accordé."
     },
     {
       "id": 295,
       "u": 19,
       "series": 2,
-      "t": "input",
-      "p": "Le chapitre que la traductrice a … (traduire).",
-      "a": "traduit",
-      "e": "COD placé avant.",
-      "o": []
+      "t": "hunt",
+      "p": "Le narrateur a évoqués les souvenirs.",
+      "a": [
+        3
+      ],
+      "e": "Le narrateur a évoqué les souvenirs.",
+      "o": [],
+      "instruction": "Cliquez sur le participe fautif ou choisissez « Aucune erreur »."
     },
     {
       "id": 296,
       "u": 19,
       "series": 2,
-      "t": "input",
-      "p": "Les documents que les archivistes ont … (conserver).",
-      "a": "conservés",
-      "e": "COD placé avant.",
-      "o": []
+      "t": "choice",
+      "p": "La romancière a décrit la ville.",
+      "a": "Après",
+      "e": "La romancière a décrit quoi ? La ville. COD après.",
+      "o": [
+        "Avant",
+        "Après",
+        "Absent"
+      ],
+      "instruction": "Indiquez la position du COD par rapport au participe."
     },
     {
       "id": 297,
       "u": 19,
       "series": 2,
-      "t": "word",
-      "p": "Le doctorant a corrigé la conclusion.",
-      "a": [
-        5
-      ],
-      "e": "Le doctorant a corrigé quoi ? la conclusion.",
+      "t": "input",
+      "p": "Les inscriptions que les chercheurs ont … (traduire).",
+      "a": "traduites",
+      "e": "Les chercheurs ont traduit quoi ? Les inscriptions. COD avant : accord.",
       "o": [],
-      "alternatives": []
+      "instruction": "Écrivez le participe passé correctement accordé."
     },
     {
       "id": 298,
       "u": 19,
       "series": 2,
-      "t": "input",
-      "p": "Les références que les étudiantes ont … (vérifier).",
-      "a": "vérifiées",
-      "e": "COD placé avant.",
-      "o": []
+      "t": "hunt",
+      "p": "La documentaliste a retrouvées les photographies.",
+      "a": [
+        3
+      ],
+      "e": "La documentaliste a retrouvé les photographies.",
+      "o": [],
+      "instruction": "Cliquez sur le participe fautif ou choisissez « Aucune erreur »."
     },
     {
       "id": 299,
       "u": 19,
       "series": 2,
-      "t": "input",
-      "p": "Le texte que la bibliothécaire a … (publier).",
-      "a": "publié",
-      "e": "COD placé avant.",
-      "o": []
+      "t": "choice",
+      "p": "Les étudiants ont appris la règle.",
+      "a": "Après",
+      "e": "Les étudiants ont appris quoi ? La règle. COD après.",
+      "o": [
+        "Avant",
+        "Après",
+        "Absent"
+      ],
+      "instruction": "Indiquez la position du COD par rapport au participe."
     },
     {
       "id": 300,
